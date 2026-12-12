@@ -1,0 +1,4377 @@
+{
+  "users": [
+    {
+      "_id": "V001",
+      "email": "visitor0@example.com",
+      "interests": [
+        "I001",
+        "I002"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "name": "Demo Visitor 1",
+      "password_hash": null,
+      "role": "visitor"
+    },
+    {
+      "_id": "V002",
+      "email": "visitor1@example.com",
+      "interests": [
+        "I001",
+        "I003"
+      ],
+      "languages": [
+        "Arabic"
+      ],
+      "name": "Demo Visitor 2",
+      "password_hash": null,
+      "role": "visitor"
+    },
+    {
+      "_id": "V003",
+      "email": "visitor2@example.com",
+      "interests": [
+        "I004",
+        "I005"
+      ],
+      "languages": [
+        "English"
+      ],
+      "name": "Demo Visitor 3",
+      "password_hash": null,
+      "role": "visitor"
+    },
+    {
+      "_id": "U002",
+      "email": "omar@example.com",
+      "name": "Omar Hassan",
+      "password_hash": null,
+      "role": "guide"
+    },
+    {
+      "_id": "U003",
+      "email": "mona@example.com",
+      "name": "Mona Ali",
+      "password_hash": null,
+      "role": "guesthouse_provider"
+    },
+    {
+      "_id": "U004",
+      "email": "yousef@example.com",
+      "name": "Yousef Ahmad",
+      "password_hash": null,
+      "role": "guide"
+    },
+    {
+      "_id": "A001",
+      "email": "admin@example.com",
+      "name": "Administrator",
+      "password_hash": null,
+      "role": "admin"
+    },
+    {
+      "_id": "V8bd73d889b8342f3848cef2ff68c92b9",
+      "name": "Demo Visitor 8",
+      "email": "visitor7@example.com",
+      "password_hash": null,
+      "role": "visitor",
+      "interest_ids": [],
+      "created_at": {
+        "$date": "2026-12-07T11:45:59.315Z"
+      }
+    },
+    {
+      "_id": "V70bdb65c8de840829da8e78977818cd7",
+      "name": "Demo Visitor 9",
+      "email": "athar.visitor@example.com",
+      "password_hash": null,
+      "role": "visitor",
+      "interest_ids": [
+        "I001",
+        "I003",
+        "I004"
+      ],
+      "created_at": {
+        "$date": "2026-12-07T11:49:04.552Z"
+      },
+      "interests": [
+        "I001",
+        "I003",
+        "I004"
+      ],
+      "languages": [
+        "Arabic",
+        "English",
+        "French",
+        "Spanish",
+        "German"
+      ],
+      "preferred_languages": [
+        "Arabic",
+        "English",
+        "French",
+        "Spanish",
+        "German"
+      ]
+    },
+    {
+      "_id": "V6c03cc5803b04f46b144cb392665d6ba",
+      "name": "Demo Visitor 10",
+      "email": "visitor9@example.com",
+      "password_hash": null,
+      "role": "visitor",
+      "interest_ids": [
+        "I001",
+        "I002",
+        "I003",
+        "I004",
+        "I005",
+        "I006"
+      ],
+      "created_at": {
+        "$date": "2026-12-07T15:49:13.857Z"
+      },
+      "interests": [
+        "I001",
+        "I002",
+        "I003",
+        "I004",
+        "I005",
+        "I006"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "preferred_languages": [
+        "Arabic",
+        "English"
+      ]
+    },
+    {
+      "_id": "Va35720b9beab42518a783b07da913ddf",
+      "name": "Demo Visitor 11",
+      "email": "visitor10@example.com",
+      "role": "visitor",
+      "password_hash": null,
+      "interests": [
+        "I006",
+        "I001"
+      ],
+      "interest_ids": [
+        "I006",
+        "I001"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "preferred_languages": [
+        "Arabic",
+        "English"
+      ],
+      "created_at": {
+        "$date": "2026-10-12T16:25:05.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "Vfc207125fc174b3d9aa14d0d15779da2",
+      "name": "Demo Visitor 12",
+      "email": "visitor11@example.com",
+      "role": "visitor",
+      "password_hash": null,
+      "interests": [
+        "I001",
+        "I003"
+      ],
+      "interest_ids": [
+        "I001",
+        "I003"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "preferred_languages": [
+        "Arabic",
+        "English"
+      ],
+      "created_at": {
+        "$date": "2026-10-12T16:25:05.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "Vdd0f273b98e04e35bb87d1c2cce995d8",
+      "name": "Demo Visitor 13",
+      "email": "visitor12@example.com",
+      "role": "visitor",
+      "password_hash": null,
+      "interests": [
+        "I002",
+        "I006"
+      ],
+      "interest_ids": [
+        "I002",
+        "I006"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "preferred_languages": [
+        "Arabic",
+        "English"
+      ],
+      "created_at": {
+        "$date": "2026-10-12T16:25:05.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "Vf2ddafafaca345f490e310287566fff2",
+      "name": "Demo Visitor 14",
+      "email": "visitor13@example.com",
+      "role": "visitor",
+      "password_hash": null,
+      "interests": [
+        "I002",
+        "I001"
+      ],
+      "interest_ids": [
+        "I002",
+        "I001"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "preferred_languages": [
+        "Arabic",
+        "English"
+      ],
+      "created_at": {
+        "$date": "2026-10-12T16:25:05.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "Va3f71daca2bf48d990608243b0056fe6",
+      "name": "Demo Visitor 15",
+      "email": "visitor14@example.com",
+      "role": "visitor",
+      "password_hash": null,
+      "interests": [
+        "I006",
+        "I005"
+      ],
+      "interest_ids": [
+        "I006",
+        "I005"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "preferred_languages": [
+        "Arabic",
+        "English"
+      ],
+      "created_at": {
+        "$date": "2026-10-12T16:25:05.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "Vad962d3372dd4265a3488a01d4181448",
+      "name": "Demo Visitor 16",
+      "email": "visitor15@example.com",
+      "role": "visitor",
+      "password_hash": null,
+      "interests": [
+        "I001",
+        "I005"
+      ],
+      "interest_ids": [
+        "I001",
+        "I005"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "preferred_languages": [
+        "Arabic",
+        "English"
+      ],
+      "created_at": {
+        "$date": "2026-10-12T16:25:05.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "V7bd369d6fe4248f29f1bc0d1c293d7f9",
+      "name": "Demo Visitor 17",
+      "email": "visitor16@example.com",
+      "role": "visitor",
+      "password_hash": null,
+      "interests": [
+        "I004",
+        "I001"
+      ],
+      "interest_ids": [
+        "I004",
+        "I001"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "preferred_languages": [
+        "Arabic",
+        "English"
+      ],
+      "created_at": {
+        "$date": "2026-10-12T16:25:05.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "Vfa353ca749a34bceaa26663211541b34",
+      "name": "Demo Visitor 18",
+      "email": "visitor17@example.com",
+      "role": "visitor",
+      "password_hash": null,
+      "interests": [
+        "I001",
+        "I006"
+      ],
+      "interest_ids": [
+        "I001",
+        "I006"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "preferred_languages": [
+        "Arabic",
+        "English"
+      ],
+      "created_at": {
+        "$date": "2026-10-12T16:25:05.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "Vbad56dbc9c2a4ba8992e1980dc5bcd70",
+      "name": "Demo Visitor 19",
+      "email": "visitor18@example.com",
+      "role": "visitor",
+      "password_hash": null,
+      "interests": [
+        "I002",
+        "I006"
+      ],
+      "interest_ids": [
+        "I002",
+        "I006"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "preferred_languages": [
+        "Arabic",
+        "English"
+      ],
+      "created_at": {
+        "$date": "2026-10-12T16:25:05.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "V0975d4edd64b4486b7531ec31578803a",
+      "name": "Demo Visitor 20",
+      "email": "visitor19@example.com",
+      "role": "visitor",
+      "password_hash": null,
+      "interests": [
+        "I005",
+        "I006"
+      ],
+      "interest_ids": [
+        "I005",
+        "I006"
+      ],
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "preferred_languages": [
+        "Arabic",
+        "English"
+      ],
+      "created_at": {
+        "$date": "2026-10-12T16:25:05.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    }
+  ],
+  "cities": [
+    {
+      "_id": "C001",
+      "country": "Palestine",
+      "name": "Hebron",
+      "name_ar": "الخليل",
+      "name_en": "Hebron",
+      "wiki_article": "Hebron",
+      "wiki_category": "Hebron",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C001.jpg",
+          "title": "File:Hebron Citadel and Ibrahimi Mosque.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hebron_Citadel_and_Ibrahimi_Mosque.jpg",
+          "author": "Rajab Edrees",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ],
+      "photos": []
+    },
+    {
+      "_id": "C002",
+      "country": "Palestine",
+      "name": "Bethlehem",
+      "name_ar": "بيت لحم",
+      "name_en": "Bethlehem",
+      "wiki_article": "Bethlehem",
+      "wiki_category": "Bethlehem",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C002.jpg",
+          "title": "File:Church of Nativity.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File:Church_of_Nativity.JPG",
+          "author": "Rudolph.A.furtado",
+          "license": "Public domain",
+          "license_url": ""
+        }
+      ],
+      "photos": []
+    },
+    {
+      "_id": "C003",
+      "country": "Palestine",
+      "name": "Jericho",
+      "name_ar": "أريحا",
+      "name_en": "Jericho",
+      "wiki_article": "Jericho",
+      "wiki_category": "Jericho",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C003.jpg",
+          "title": "File:Hisham Palace in Jericho2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hisham_Palace_in_Jericho2.jpg",
+          "author": "Randa Fawzi",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ],
+      "photos": []
+    },
+    {
+      "_id": "C004",
+      "country": "Palestine",
+      "name": "Nablus",
+      "name_ar": "نابلس",
+      "name_en": "Nablus",
+      "wiki_article": "Nablus",
+      "wiki_category": "Nablus",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C004.jpg",
+          "title": "File:Nablus 001.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Nablus_001.jpg",
+          "author": "أمين",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ],
+      "photos": []
+    },
+    {
+      "_id": "C005",
+      "name": "Jerusalem",
+      "name_ar": "القدس",
+      "name_en": "Jerusalem",
+      "photos": [],
+      "wiki_article": "Old City of Jerusalem",
+      "wiki_category": "Old City of Jerusalem",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C005.jpg",
+          "title": "File:Dôme du Rocher, Jérusalem.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:D%C3%B4me_du_Rocher,_J%C3%A9rusalem.jpg",
+          "author": "Imhotep tep",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        }
+      ]
+    },
+    {
+      "_id": "C006",
+      "name": "Ramallah",
+      "name_ar": "رام الله",
+      "name_en": "Ramallah",
+      "photos": [],
+      "wiki_article": "Ramallah",
+      "wiki_category": "Ramallah",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C006.jpg",
+          "title": "File:Mahmoud Darwish Museum.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Mahmoud_Darwish_Museum.jpg",
+          "author": "Neil Falzon",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+        }
+      ]
+    },
+    {
+      "_id": "C007",
+      "name": "Jenin",
+      "name_ar": "جنين",
+      "name_en": "Jenin",
+      "photos": [],
+      "wiki_article": "Jenin",
+      "wiki_category": "Jenin",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C007.jpg",
+          "title": "File:كنيسة برقين- فلسطين.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A8%D8%B1%D9%82%D9%8A%D9%86-_%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86.jpg",
+          "author": "Fida.kh",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "_id": "C008",
+      "name": "Tulkarm",
+      "name_ar": "طولكرم",
+      "name_en": "Tulkarm",
+      "photos": [],
+      "wiki_article": "Tulkarm",
+      "wiki_category": "Tulkarm",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C008.jpg",
+          "title": "File:Aerial view of Tulkarm 02.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Tulkarm_02.jpg",
+          "author": "Mohammad Hijjawi",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "_id": "C009",
+      "name": "Qalqilya",
+      "name_ar": "قلقيلية",
+      "name_en": "Qalqilya",
+      "photos": [],
+      "wiki_article": "Qalqilya",
+      "wiki_category": "Qalqilya",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C009.jpg",
+          "title": "File:Qalqilya.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Qalqilya.jpg",
+          "author": "Moh.1986",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        }
+      ]
+    },
+    {
+      "_id": "C010",
+      "name": "Salfit",
+      "name_ar": "سلفيت",
+      "name_en": "Salfit",
+      "photos": [],
+      "wiki_article": "Salfit",
+      "wiki_category": "Salfit",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C010.jpg",
+          "title": "File:Deir Istiya 02.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Deir_Istiya_02.jpg",
+          "author": "أمين",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "_id": "C011",
+      "name": "Tubas",
+      "name_ar": "طوباس",
+      "name_en": "Tubas",
+      "photos": [],
+      "wiki_article": "Tubas",
+      "wiki_category": "Tubas",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C011.jpg",
+          "title": "File:Tubas.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Tubas.jpg",
+          "author": "No machine-readable author provided. Producer assumed (based on copyright claims).",
+          "license": "Public domain",
+          "license_url": ""
+        }
+      ]
+    },
+    {
+      "_id": "C012",
+      "name": "Gaza City",
+      "name_ar": "مدينة غزة",
+      "name_en": "Gaza City",
+      "photos": [],
+      "wiki_article": "Gaza City",
+      "wiki_category": "Gaza City",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C012.jpg",
+          "title": "File:المسجد العمري الكبير في مدينة غزة.jpg (Archival photograph)",
+          "source": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D9%81%D9%8A_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%BA%D8%B2%D8%A9.jpg",
+          "author": "Alaa El halaby",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "_id": "C013",
+      "name": "Jabalia",
+      "name_ar": "جباليا",
+      "name_en": "Jabalia",
+      "photos": [],
+      "wiki_article": "Jabalia",
+      "wiki_category": "Jabalia",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C013.jpg",
+          "title": "File:مؤذنة مسجد.JPG (Archival photograph)",
+          "source": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%A4%D8%B0%D9%86%D8%A9_%D9%85%D8%B3%D8%AC%D8%AF.JPG",
+          "author": "Khaled abuwarda",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "_id": "C014",
+      "name": "Deir al-Balah",
+      "name_ar": "دير البلح",
+      "name_en": "Deir al-Balah",
+      "photos": [],
+      "wiki_article": "Deir al-Balah",
+      "wiki_category": "Deir al-Balah",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C014.jpg",
+          "title": "File:GAZA009.jpg (Archival photograph)",
+          "source": "https://commons.wikimedia.org/wiki/File:GAZA009.jpg",
+          "author": "RIZEK ABDELJAWAD",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "_id": "C015",
+      "name": "Khan Yunis",
+      "name_ar": "خان يونس",
+      "name_en": "Khan Yunis",
+      "photos": [],
+      "wiki_article": "Khan Yunis",
+      "wiki_category": "Khan Yunis",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C015.jpg",
+          "title": "File:Barquq castle exterior.jpg (Archival photograph)",
+          "source": "https://commons.wikimedia.org/wiki/File:Barquq_castle_exterior.jpg",
+          "author": "Ahmed Hasi Alagha",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "_id": "C016",
+      "name": "Rafah",
+      "name_ar": "رفح",
+      "name_en": "Rafah",
+      "photos": [],
+      "wiki_article": "Rafah",
+      "wiki_category": "Rafah (Palestine)",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C016.jpg",
+          "title": "File:Rafah-11252.jpg (Archival photograph)",
+          "source": "https://commons.wikimedia.org/wiki/File:Rafah-11252.jpg",
+          "author": "Freedom's Falcon",
+          "license": "Public domain",
+          "license_url": ""
+        }
+      ]
+    }
+  ],
+  "interests": [
+    {
+      "_id": "I001",
+      "name": "History"
+    },
+    {
+      "_id": "I002",
+      "name": "Architecture"
+    },
+    {
+      "_id": "I003",
+      "name": "Religious Heritage"
+    },
+    {
+      "_id": "I004",
+      "name": "Archaeology"
+    },
+    {
+      "_id": "I005",
+      "name": "Local Markets"
+    },
+    {
+      "_id": "I006",
+      "name": "Traditional Food"
+    }
+  ],
+  "sites": [
+    {
+      "_id": "S001",
+      "category": "Historical",
+      "city_id": "C001",
+      "description": {
+        "en": "Historic stone buildings, traditional architecture and local markets.",
+        "ar": "مبان حجرية تاريخية وعمارة تراثية وأسواق شعبية."
+      },
+      "interest_ids": [
+        "I001",
+        "I002",
+        "I005"
+      ],
+      "name": "Hebron Old City",
+      "name_ar": "البلدة القديمة في الخليل",
+      "photos": [],
+      "description_ar": "أزقة حجرية ومبانٍ تاريخية وأسواق تقليدية تشكل قلب مدينة الخليل.",
+      "description_en": "Stone alleys, historic buildings and traditional markets form the historic centre of Hebron.",
+      "name_en": "Hebron Old City",
+      "wiki_article": "Old City of Hebron",
+      "wiki_category": "Old City of Hebron",
+      "gallery": [
+        {
+          "url": "/assets/images/sites/S001_1_20261211_175733_458541.jpg",
+          "title": "File:Old City of Hebron.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Old_City_of_Hebron.jpg",
+          "author": "بدارين",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2015-09-08 10:13:02"
+        },
+        {
+          "url": "/assets/images/sites/S001_2_20261211_175736_516640.jpg",
+          "title": "File:Old City - Hebron.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Old_City_-_Hebron.jpg",
+          "author": "مي هشلمون",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2022-01-26"
+        },
+        {
+          "url": "/assets/images/sites/S001_3_20261211_175739_044474.jpg",
+          "title": "File:Old Town in Hebron.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Old_Town_in_Hebron.jpg",
+          "author": "Nirvana dwaik1",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2019-03-15"
+        }
+      ]
+    },
+    {
+      "_id": "S002",
+      "category": "Religious",
+      "city_id": "C001",
+      "description": {
+        "en": "A religious landmark with historical architecture.",
+        "ar": "معلم ديني وتاريخي يتميز بعمارته."
+      },
+      "interest_ids": [
+        "I001",
+        "I002",
+        "I003"
+      ],
+      "name": "Ibrahimi Mosque",
+      "name_ar": "المسجد الإبراهيمي",
+      "photos": [],
+      "description_ar": "معلم ديني وتاريخي يقع في البلدة القديمة في الخليل.",
+      "description_en": "A historic religious complex in the old city of Hebron.",
+      "name_en": "Ibrahimi Mosque",
+      "wiki_article": "Cave of the Patriarchs",
+      "wiki_category": "Cave of the Patriarchs",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C001.jpg",
+          "title": "File:Hebron Citadel and Ibrahimi Mosque.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hebron_Citadel_and_Ibrahimi_Mosque.jpg",
+          "author": "Rajab Edrees",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "_id": "S003",
+      "category": "Religious",
+      "city_id": "C002",
+      "description": {
+        "en": "A historic church and religious heritage site.",
+        "ar": "كنيسة تاريخية وموقع للتراث الديني."
+      },
+      "interest_ids": [
+        "I001",
+        "I003"
+      ],
+      "name": "Church of the Nativity",
+      "name_ar": "كنيسة المهد",
+      "photos": [],
+      "description_ar": "كنيسة تاريخية ترتبط بميلاد السيد المسيح وتقاليد الحج في بيت لحم.",
+      "description_en": "A historic church associated with the birth of Jesus and the pilgrimage tradition in Bethlehem.",
+      "name_en": "Church of the Nativity",
+      "wiki_article": "Church of the Nativity",
+      "wiki_category": "Church of the Nativity (Bethlehem)",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C002.jpg",
+          "title": "File:Church of Nativity.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File:Church_of_Nativity.JPG",
+          "author": "Rudolph.A.furtado",
+          "license": "Public domain",
+          "license_url": ""
+        }
+      ]
+    },
+    {
+      "_id": "S004",
+      "category": "Historical",
+      "city_id": "C002",
+      "description": {
+        "en": "Traditional streets, historic buildings and cultural heritage.",
+        "ar": "شوارع تراثية ومبان تاريخية وتراث ثقافي."
+      },
+      "interest_ids": [
+        "I001",
+        "I002",
+        "I005"
+      ],
+      "name": "Bethlehem Old City",
+      "name_ar": "البلدة القديمة في بيت لحم",
+      "photos": [],
+      "description_ar": "شوارع تاريخية وبيوت تقليدية وحرف تراثية تحيط بمسار الحج.",
+      "description_en": "Historic streets, traditional houses and craft traditions surround the pilgrimage route.",
+      "name_en": "Bethlehem Old City",
+      "wiki_article": "Old City of Bethlehem",
+      "wiki_category": "Old City of Bethlehem",
+      "gallery": [
+        {
+          "url": "/assets/images/sites/S004_1_20261211_175741_816367.jpg",
+          "title": "File:Palestine, Bethlehem, (Old city).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Palestine,_Bethlehem,_(Old_city).jpg",
+          "author": "Britchi Mirela",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2014-10-22 09:48:10"
+        }
+      ]
+    },
+    {
+      "_id": "S005",
+      "category": "Archaeological",
+      "city_id": "C003",
+      "description": {
+        "en": "An archaeological site containing remains of ancient settlements.",
+        "ar": "موقع أثري يضم بقايا مستوطنات بشرية قديمة."
+      },
+      "interest_ids": [
+        "I001",
+        "I004"
+      ],
+      "name": "Tell es-Sultan",
+      "name_ar": "تل السلطان",
+      "photos": [],
+      "description_ar": "تل أثري في أريحا القديمة يحفظ شواهد على المجتمعات المستقرة المبكرة.",
+      "description_en": "The archaeological mound of Ancient Jericho preserves evidence of early settled communities.",
+      "name_en": "Tell es-Sultan",
+      "wiki_article": "Tell es-Sultan",
+      "wiki_category": "Tell es-Sultan",
+      "gallery": [
+        {
+          "url": "/assets/images/sites/S005_1_20261211_175744_722925.jpg",
+          "title": "File:Tell es-Sultan, Jericho, Palestine1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Tell_es-Sultan,_Jericho,_Palestine1.jpg",
+          "author": "Diego Delso",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "date": "2011-09-29"
+        },
+        {
+          "url": "/assets/images/sites/S005_2_20261211_175747_524994.jpg",
+          "title": "File:Tell es-sultan.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Tell_es-sultan.jpg",
+          "author": "Fullo88 at Italian Wikipedia",
+          "license": "Public domain",
+          "license_url": "",
+          "date": "5 March 2008 (original upload date)"
+        },
+        {
+          "url": "/assets/images/sites/S005_3_20261211_175750_012225.jpg",
+          "title": "File:Jericho BW 1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Jericho_BW_1.jpg",
+          "author": "Berthold Werner",
+          "license": "Public domain",
+          "license_url": "",
+          "date": "2010-09-19"
+        }
+      ]
+    },
+    {
+      "_id": "S006",
+      "category": "Archaeological",
+      "city_id": "C003",
+      "description": {
+        "en": "Historic palace ruins, mosaics and Islamic architecture.",
+        "ar": "آثار قصر تاريخي وفسيفساء وعمارة إسلامية."
+      },
+      "interest_ids": [
+        "I001",
+        "I002",
+        "I004"
+      ],
+      "name": "Hisham Palace",
+      "name_ar": "قصر هشام",
+      "photos": [],
+      "description_ar": "مجمع قصور من العصر الأموي يشتهر بآثاره المعمارية وفسيفسائه.",
+      "description_en": "An Umayyad-era palace complex known for its architectural remains and mosaics.",
+      "name_en": "Hisham Palace",
+      "wiki_article": "Hisham's Palace",
+      "wiki_category": "Hisham's Palace",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C003.jpg",
+          "title": "File:Hisham Palace in Jericho2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hisham_Palace_in_Jericho2.jpg",
+          "author": "Randa Fawzi",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "url": "/assets/images/sites/S006_2_20261211_175752_918388.jpg",
+          "title": "File:Jericho byzantinische Mosaike 3.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File:Jericho_byzantinische_Mosaike_3.JPG",
+          "author": "Zairon",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2014-03-06 17:07:16"
+        },
+        {
+          "url": "/assets/images/sites/S006_3_20261211_175755_806206.jpg",
+          "title": "File:Hisham Palace in Jericho1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hisham_Palace_in_Jericho1.jpg",
+          "author": "Randa Fawzi",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2017-09-27"
+        }
+      ]
+    },
+    {
+      "_id": "S007",
+      "category": "Historical",
+      "city_id": "C004",
+      "description": {
+        "en": "Traditional markets, historic buildings and Palestinian food.",
+        "ar": "أسواق شعبية ومبان تاريخية ومأكولات فلسطينية."
+      },
+      "interest_ids": [
+        "I001",
+        "I005",
+        "I006"
+      ],
+      "name": "Nablus Old City",
+      "name_ar": "البلدة القديمة في نابلس",
+      "photos": [],
+      "description_ar": "أسواق تاريخية وصناعة الصابون التقليدي وعمارة البلدة القديمة.",
+      "description_en": "Historic markets, traditional soap production and old urban architecture.",
+      "name_en": "Nablus Old City",
+      "wiki_article": "Old City of Nablus",
+      "wiki_category": "Old City of Nablus",
+      "gallery": [
+        {
+          "url": "/assets/images/sites/S007_1_20261211_175758_527417.jpg",
+          "title": "File:نابلس-المدينة القديمة.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%D9%86%D8%A7%D8%A8%D9%84%D8%B3-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9.jpg",
+          "author": "Fida.kh",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2021-01-22"
+        },
+        {
+          "url": "/assets/images/sites/S007_2_20261211_175801_701907.jpg",
+          "title": "File:Old City (Nablus).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Old_City_(Nablus).jpg",
+          "author": "Moataz1997",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2013-08-12 13:28:16"
+        },
+        {
+          "url": "/assets/images/sites/S007_3_20261211_175804_441309.jpg",
+          "title": "File:Nablus old city 1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Nablus_old_city_1.jpg",
+          "author": "Mohammad Hijjawi",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2017-03-07 14:53:04"
+        }
+      ]
+    },
+    {
+      "_id": "S008",
+      "category": "Archaeological",
+      "city_id": "C004",
+      "description": {
+        "en": "Ancient archaeological remains and historical monuments.",
+        "ar": "آثار قديمة ومعالم تاريخية."
+      },
+      "interest_ids": [
+        "I001",
+        "I004"
+      ],
+      "name": "Sebastia",
+      "name_ar": "سبسطية",
+      "photos": [],
+      "description_ar": "بلدة أثرية في محافظة نابلس تضم بقايا من عصور تاريخية متعددة.",
+      "description_en": "An archaeological town in the Nablus governorate with remains from multiple historical periods.",
+      "name_en": "Sebastia",
+      "wiki_article": "Sebastia, Nablus",
+      "wiki_category": "Sebastia",
+      "gallery": [
+        {
+          "url": "/assets/images/sites/S008_1_20261211_175807_012917.jpg",
+          "title": "File:Ancient Roman ruins by Sebastia 25.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_ruins_by_Sebastia_25.jpg",
+          "author": "Daniel Ventura",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "date": "2007-04-04"
+        }
+      ]
+    },
+    {
+      "_id": "S009",
+      "category": "Historical",
+      "city_id": "C005",
+      "description": "Historic walls, quarters, markets and religious monuments in the old city.",
+      "description_ar": "أسوار وأحياء وأسواق ومعالم دينية في البلدة القديمة.",
+      "description_en": "Historic walls, quarters, markets and religious monuments in the old city.",
+      "interest_ids": [
+        "I001",
+        "I002",
+        "I003",
+        "I005"
+      ],
+      "name": "Old City of Jerusalem",
+      "name_ar": "البلدة القديمة في القدس",
+      "name_en": "Old City of Jerusalem",
+      "photos": [],
+      "wiki_article": "Old City of Jerusalem",
+      "wiki_category": "Old City of Jerusalem",
+      "gallery": [
+        {
+          "url": "/assets/images/sites/S009_1_20261211_175809_916223.jpg",
+          "title": "File:Jerusalem Old City.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_Old_City.jpg",
+          "author": "Jfragments",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "date": "2010-04-24"
+        },
+        {
+          "url": "/assets/images/sites/S009_2_20261211_175812_553695.jpg",
+          "title": "File:Jerusalem Old city panorama.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Jerusalem_Old_city_panorama.jpg",
+          "author": "Beko",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2018-11-07 13:11:30"
+        },
+        {
+          "url": "/assets/images/sites/S009_3_20261211_175815_669859.jpg",
+          "title": "File:Old City of Jerusalem.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Old_City_of_Jerusalem.jpg",
+          "author": "Yazan Jwailes",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2017-12-28"
+        }
+      ]
+    },
+    {
+      "_id": "S010",
+      "category": "Religious",
+      "city_id": "C005",
+      "description": "A landmark of early Islamic architecture within Al-Haram al-Sharif.",
+      "description_ar": "معلم من العمارة الإسلامية المبكرة داخل الحرم الشريف.",
+      "description_en": "A landmark of early Islamic architecture within Al-Haram al-Sharif.",
+      "interest_ids": [
+        "I001",
+        "I002",
+        "I003"
+      ],
+      "name": "Dome of the Rock",
+      "name_ar": "قبة الصخرة",
+      "name_en": "Dome of the Rock",
+      "photos": [],
+      "wiki_article": "Dome of the Rock",
+      "wiki_category": "Dome of the Rock",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C005.jpg",
+          "title": "File:Dôme du Rocher, Jérusalem.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:D%C3%B4me_du_Rocher,_J%C3%A9rusalem.jpg",
+          "author": "Imhotep tep",
+          "license": "CC0",
+          "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        }
+      ]
+    },
+    {
+      "_id": "S011",
+      "category": "Religious",
+      "city_id": "C005",
+      "description": "The historic congregational prayer hall at the southern end of Al-Aqsa Mosque compound.",
+      "description_ar": "المصلى التاريخي في الجهة الجنوبية من المسجد الأقصى.",
+      "description_en": "The historic congregational prayer hall at the southern end of Al-Aqsa Mosque compound.",
+      "interest_ids": [
+        "I001",
+        "I002",
+        "I003"
+      ],
+      "name": "Al-Qibli Mosque",
+      "name_ar": "المصلى القبلي",
+      "name_en": "Al-Qibli Mosque",
+      "photos": [],
+      "wiki_article": "Qibli Mosque",
+      "wiki_category": "Al-Qibli Mosque",
+      "gallery": [
+        {
+          "url": "/assets/images/sites/S011_1_20261211_175818_161815.jpg",
+          "title": "File:Al-Qibli Mosque.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Al-Qibli_Mosque.jpg",
+          "author": "فاطمة معاوية عامر",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2013-08-12"
+        },
+        {
+          "url": "/assets/images/sites/S011_2_20261211_175820_972635.jpg",
+          "title": "File:Al-Aqsa Mosque, Jerusalem - Exterior - panoramio.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Al-Aqsa_Mosque,_Jerusalem_-_Exterior_-_panoramio.jpg",
+          "author": "Eassa",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+          "date": "Taken on 7 June 2015"
+        }
+      ]
+    },
+    {
+      "_id": "S012",
+      "category": "Religious",
+      "city_id": "C005",
+      "description": "A major Christian pilgrimage church in the Christian Quarter of the old city.",
+      "description_ar": "كنيسة تاريخية للحج المسيحي في حارة النصارى بالبلدة القديمة.",
+      "description_en": "A major Christian pilgrimage church in the Christian Quarter of the old city.",
+      "interest_ids": [
+        "I001",
+        "I003"
+      ],
+      "name": "Church of the Holy Sepulchre",
+      "name_ar": "كنيسة القيامة",
+      "name_en": "Church of the Holy Sepulchre",
+      "photos": [],
+      "wiki_article": "Church of the Holy Sepulchre",
+      "wiki_category": "Church of the Holy Sepulchre",
+      "gallery": [
+        {
+          "url": "/assets/images/sites/S012_1_20261211_175823_753948.jpg",
+          "title": "File:Holy sepulchre exterior.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Holy_sepulchre_exterior.jpg",
+          "author": "Wayne McLean, user jgritz",
+          "license": "CC BY 2.0",
+          "license_url": "https://creativecommons.org/licenses/by/2.0",
+          "date": "27/03/2005, Easter Sunday"
+        },
+        {
+          "url": "/assets/images/sites/S012_2_20261211_175826_716087.jpg",
+          "title": "File:Church of the Holy Sepulchre - Dome exterior.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Sepulchre_-_Dome_exterior.JPG",
+          "author": "Anton Croos",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2008-12-02"
+        }
+      ]
+    },
+    {
+      "_id": "S013",
+      "category": "Historical",
+      "city_id": "C006",
+      "description": "Traditional houses and historic streets in the old town of Ramallah.",
+      "description_ar": "بيوت تقليدية وشوارع تاريخية في البلدة القديمة في رام الله.",
+      "description_en": "Traditional houses and historic streets in the old town of Ramallah.",
+      "interest_ids": [
+        "I001",
+        "I002"
+      ],
+      "name": "Ramallah Old Town",
+      "name_ar": "البلدة القديمة في رام الله",
+      "name_en": "Ramallah Old Town",
+      "photos": [],
+      "wiki_article": "Old Town of Ramallah",
+      "wiki_category": "Old Town of Ramallah",
+      "gallery": [
+        {
+          "url": "/assets/images/sites/S013_1_20261211_175829_462595.jpg",
+          "title": "File:Ramallah Old city.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ramallah_Old_city.jpg",
+          "author": "Fateen888",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2023-09-04"
+        },
+        {
+          "url": "/assets/images/sites/S013_2_20261211_175831_801394.jpg",
+          "title": "File:Ramallah view Old city.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ramallah_view_Old_city.jpg",
+          "author": "Fateen888",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2023-09-03"
+        }
+      ]
+    },
+    {
+      "_id": "S014",
+      "category": "Cultural",
+      "city_id": "C006",
+      "description": "A cultural institution dedicated to the life and literary legacy of Mahmoud Darwish.",
+      "description_ar": "مؤسسة ثقافية تعنى بحياة الشاعر محمود درويش وإرثه الأدبي.",
+      "description_en": "A cultural institution dedicated to the life and literary legacy of Mahmoud Darwish.",
+      "interest_ids": [
+        "I001"
+      ],
+      "name": "Mahmoud Darwish Museum",
+      "name_ar": "متحف محمود درويش",
+      "name_en": "Mahmoud Darwish Museum",
+      "photos": [],
+      "wiki_article": "Mahmoud Darwish Museum",
+      "wiki_category": "Mahmoud Darwish Museum",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C006.jpg",
+          "title": "File:Mahmoud Darwish Museum.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Mahmoud_Darwish_Museum.jpg",
+          "author": "Neil Falzon",
+          "license": "CC BY-SA 2.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+        }
+      ]
+    },
+    {
+      "_id": "S015",
+      "category": "Religious",
+      "city_id": "C007",
+      "description": "A historic Christian church in Burqin, near Jenin.",
+      "description_ar": "كنيسة مسيحية تاريخية في بلدة برقين قرب جنين.",
+      "description_en": "A historic Christian church in Burqin, near Jenin.",
+      "interest_ids": [
+        "I001",
+        "I002",
+        "I003"
+      ],
+      "name": "Burqin Church",
+      "name_ar": "كنيسة برقين",
+      "name_en": "Burqin Church",
+      "photos": [],
+      "wiki_article": "Burqin Church",
+      "wiki_category": "Burqin Church",
+      "gallery": [
+        {
+          "url": "/assets/images/cities/C007.jpg",
+          "title": "File:كنيسة برقين- فلسطين.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%D9%83%D9%86%D9%8A%D8%B3%D8%A9_%D8%A8%D8%B1%D9%82%D9%8A%D9%86-_%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86.jpg",
+          "author": "Fida.kh",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "_id": "S016",
+      "category": "Archaeological",
+      "city_id": "C008",
+      "description": "An archaeological area south of Tulkarm with historic remains and pottery traditions.",
+      "description_ar": "منطقة أثرية جنوب طولكرم تضم بقايا تاريخية وتراث صناعة الفخار.",
+      "description_en": "An archaeological area south of Tulkarm with historic remains and pottery traditions.",
+      "interest_ids": [
+        "I001",
+        "I004"
+      ],
+      "name": "Khirbet Irtah",
+      "name_ar": "خربة ارتاح",
+      "name_en": "Khirbet Irtah",
+      "photos": [],
+      "wiki_article": "Irtah",
+      "wiki_category": "Irtah",
+      "gallery": [
+        {
+          "url": "/assets/images/heritage/4a3840e1a19fb1edda689840.jpg",
+          "title": "File:Irtah Village1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Irtah_Village1.jpg",
+          "author": "Mohammad Hijjawi",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "url": "/assets/images/heritage/ca7054c386d2dcbbeb605899.jpg",
+          "title": "File:Irtah Village2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Irtah_Village2.jpg",
+          "author": "Mohammad Hijjawi",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "url": "/assets/images/heritage/3149d28b7770bb3abe498481.jpg",
+          "title": "File:Farun 1942.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Farun_1942.jpg",
+          "author": "British Mandate Government",
+          "license": "Public domain",
+          "license_url": ""
+        }
+      ]
+    },
+    {
+      "_id": "S017",
+      "category": "Archaeological",
+      "city_id": "C009",
+      "description": "An archaeological site east of Qalqilya.",
+      "description_ar": "موقع أثري يقع شرق مدينة قلقيلية.",
+      "description_en": "An archaeological site east of Qalqilya.",
+      "interest_ids": [
+        "I001",
+        "I004"
+      ],
+      "name": "Khirbet Sir",
+      "name_ar": "خربة صير",
+      "name_en": "Khirbet Sir",
+      "photos": [],
+      "wiki_article": "Khirbet Sir",
+      "wiki_category": "Khirbet Sir",
+      "gallery": [
+        {
+          "url": "/assets/images/heritage/c6498a7a73284adb37b433c9.jpg",
+          "title": "File:Jaiyus 1943.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Jaiyus_1943.jpg",
+          "author": "British Mandate Government",
+          "license": "Public domain",
+          "license_url": ""
+        }
+      ]
+    },
+    {
+      "_id": "S018",
+      "category": "Historical",
+      "city_id": "C010",
+      "description": "A historic locality in Salfit governorate with traditional stone architecture.",
+      "description_ar": "بلدة تاريخية في محافظة سلفيت تتميز بعمارتها الحجرية التقليدية.",
+      "description_en": "A historic locality in Salfit governorate with traditional stone architecture.",
+      "interest_ids": [
+        "I001",
+        "I002"
+      ],
+      "name": "Deir Istiya Old Town",
+      "name_ar": "البلدة القديمة في دير استيا",
+      "name_en": "Deir Istiya Old Town",
+      "photos": [],
+      "wiki_article": "Deir Istiya",
+      "wiki_category": "Deir Istiya",
+      "gallery": [
+        {
+          "url": "/assets/images/heritage/403fd775154d353ff30163e4.jpg",
+          "title": "File:Dayr Istiya-26341.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Dayr_Istiya-26341.jpg",
+          "author": "Ramzi zeidan",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "url": "/assets/images/heritage/24e428782e4847495a2ddf5a.jpg",
+          "title": "File:Deir-Istiya-133948.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Deir-Istiya-133948.jpg",
+          "author": "Bukvoed",
+          "license": "CC BY 4.0",
+          "license_url": "https://creativecommons.org/licenses/by/4.0"
+        }
+      ]
+    },
+    {
+      "_id": "S019",
+      "category": "Archaeological",
+      "city_id": "C011",
+      "description": "An archaeological mound in the Tubas governorate on the Nablus-Tubas road.",
+      "description_ar": "تل أثري في محافظة طوباس على الطريق الواصل بين نابلس وطوباس.",
+      "description_en": "An archaeological mound in the Tubas governorate on the Nablus-Tubas road.",
+      "interest_ids": [
+        "I001",
+        "I004"
+      ],
+      "name": "Tell el-Farah North",
+      "name_ar": "تل الفارعة الشمالي",
+      "name_en": "Tell el-Farah North",
+      "photos": [],
+      "wiki_article": "Tell el-Far'ah (North)",
+      "wiki_category": "Tell el-Far'ah (North)"
+    },
+    {
+      "_id": "S020",
+      "category": "Religious",
+      "city_id": "C012",
+      "description": "A landmark of Gaza's historic centre. This entry documents its heritage, not its current condition.",
+      "description_ar": "معلم من معالم مركز غزة التاريخي. يوثق هذا السجل التراث ولا يصف الحالة الراهنة.",
+      "description_en": "A landmark of Gaza's historic centre. This entry documents its heritage, not its current condition.",
+      "interest_ids": [
+        "I001",
+        "I002",
+        "I003"
+      ],
+      "name": "Great Omari Mosque",
+      "name_ar": "المسجد العمري الكبير",
+      "name_en": "Great Omari Mosque",
+      "photos": [],
+      "wiki_article": "Great Mosque of Gaza",
+      "wiki_category": "Great Mosque of Gaza",
+      "gallery": [
+        {
+          "url": "/assets/images/sites/S020_1_20261211_175834_037372.jpg",
+          "title": "المسجد العمري الكبير في مدينة غزة.jpg - Reference photograph",
+          "source": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1_%D9%81%D9%8A_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%BA%D8%B2%D8%A9.jpg",
+          "author": "Alaa El halaby",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2015-06-28"
+        },
+        {
+          "url": "/assets/images/heritage/53464c1979caf6e6ea8053fa.jpg",
+          "title": "Big mosque - panoramio.jpg - Reference photograph",
+          "source": "https://commons.wikimedia.org/wiki/File:Big_mosque_-_panoramio.jpg",
+          "author": "rahimabaid",
+          "license": "CC BY-SA 3.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        }
+      ]
+    },
+    {
+      "_id": "S021",
+      "category": "Religious",
+      "city_id": "C012",
+      "description": "A historic Orthodox church complex in Gaza City.",
+      "description_ar": "مجمع كنيسة أرثوذكسية تاريخية في مدينة غزة.",
+      "description_en": "A historic Orthodox church complex in Gaza City.",
+      "interest_ids": [
+        "I001",
+        "I003"
+      ],
+      "name": "Saint Porphyrius Church",
+      "name_ar": "كنيسة القديس برفيريوس",
+      "name_en": "Saint Porphyrius Church",
+      "photos": [],
+      "wiki_article": "Church of Saint Porphyrius",
+      "wiki_category": "Church of Saint Porphyrius",
+      "gallery": [
+        {
+          "url": "/assets/images/sites/S021_1_20261211_175836_712535.jpg",
+          "title": "Saint Porphyrius Church, Gaza City.jpg - Reference photograph",
+          "source": "https://commons.wikimedia.org/wiki/File:Saint_Porphyrius_Church,_Gaza_City.jpg",
+          "author": "Dan Palraz",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2022-11-29 11:22:14"
+        }
+      ]
+    },
+    {
+      "_id": "S022",
+      "category": "Archaeological",
+      "city_id": "C013",
+      "description": "An early Christian archaeological site in northern Gaza known for mosaic remains.",
+      "description_ar": "موقع أثري مسيحي مبكر في شمال غزة اشتهر ببقايا الفسيفساء.",
+      "description_en": "An early Christian archaeological site in northern Gaza known for mosaic remains.",
+      "interest_ids": [
+        "I001",
+        "I003",
+        "I004"
+      ],
+      "name": "Byzantine Church of Jabalia",
+      "name_ar": "الكنيسة البيزنطية في جباليا",
+      "name_en": "Byzantine Church of Jabalia",
+      "photos": [],
+      "wiki_article": "Byzantine Church of Jabalia",
+      "wiki_category": "Byzantine Church of Jabalia"
+    },
+    {
+      "_id": "S023",
+      "category": "Archaeological",
+      "city_id": "C014",
+      "description": "The Tell Umm Amer monastic remains near Nuseirat in the central Gaza Strip.",
+      "description_ar": "آثار مجمع رهباني في تل أم عامر قرب النصيرات في وسط قطاع غزة.",
+      "description_en": "The Tell Umm Amer monastic remains near Nuseirat in the central Gaza Strip.",
+      "interest_ids": [
+        "I001",
+        "I003",
+        "I004"
+      ],
+      "name": "Saint Hilarion Monastery",
+      "name_ar": "دير القديس هيلاريون",
+      "name_en": "Saint Hilarion Monastery",
+      "photos": [],
+      "wiki_article": "Saint Hilarion Monastery",
+      "wiki_category": "Saint Hilarion Monastery",
+      "gallery": [
+        {
+          "url": "/assets/images/sites/S023_1_20261211_175838_917038.jpg",
+          "title": "GAZA009.jpg - Reference photograph",
+          "source": "https://commons.wikimedia.org/wiki/File:GAZA009.jpg",
+          "author": "RIZEK ABDELJAWAD",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2024-08-15 11:57:51"
+        },
+        {
+          "url": "/assets/images/sites/S023_2_20261211_175841_564907.jpg",
+          "title": "GAZA003.jpg - Reference photograph",
+          "source": "https://commons.wikimedia.org/wiki/File:GAZA003.jpg",
+          "author": "RIZEK ABDELJAWAD",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2023-03-07 12:00:08"
+        },
+        {
+          "url": "/assets/images/sites/S023_3_20261211_175844_672774.jpg",
+          "title": "GAZA004.jpg - Reference photograph",
+          "source": "https://commons.wikimedia.org/wiki/File:GAZA004.jpg",
+          "author": "RIZEK ABDELJAWAD",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2024-08-15 10:46:06"
+        }
+      ]
+    },
+    {
+      "_id": "S024",
+      "category": "Historical",
+      "city_id": "C015",
+      "description": "A historic fortified caravanserai in Khan Yunis associated with the Mamluk period.",
+      "description_ar": "خان محصن تاريخي في خان يونس يعود إلى العصر المملوكي.",
+      "description_en": "A historic fortified caravanserai in Khan Yunis associated with the Mamluk period.",
+      "interest_ids": [
+        "I001",
+        "I002"
+      ],
+      "name": "Barquq Castle",
+      "name_ar": "قلعة برقوق",
+      "name_en": "Barquq Castle",
+      "photos": [],
+      "wiki_article": "Barquq Castle",
+      "wiki_category": "Barquq Castle",
+      "gallery": [
+        {
+          "url": "/assets/images/heritage/b34f30f767078ae93245eecb.jpg",
+          "title": "Barquq castle exterior.jpg - Reference photograph",
+          "source": "https://commons.wikimedia.org/wiki/File:Barquq_castle_exterior.jpg",
+          "author": "Ahmed Hasi Alagha",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        },
+        {
+          "url": "/assets/images/heritage/70137874dc92bf1d1e40351a.jpg",
+          "title": "Barquq castle interior.jpg - Reference photograph",
+          "source": "https://commons.wikimedia.org/wiki/File:Barquq_castle_interior.jpg",
+          "author": "Ahmed Hasi Alagha",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "_id": "S025",
+      "category": "Archaeological",
+      "city_id": "C016",
+      "description": "An archaeological location associated with the historical settlement of Rafah.",
+      "description_ar": "موقع أثري يرتبط بالاستيطان التاريخي في رفح.",
+      "description_en": "An archaeological location associated with the historical settlement of Rafah.",
+      "interest_ids": [
+        "I001",
+        "I004"
+      ],
+      "name": "Tell Rafah",
+      "name_ar": "تل رفح",
+      "name_en": "Tell Rafah",
+      "photos": [],
+      "wiki_article": "Tell Rafah",
+      "wiki_category": "Tell Rafah"
+    }
+  ],
+  "providers": [
+    {
+      "_id": "G001",
+      "city_id": "C001",
+      "covered_sites": [
+        "S001",
+        "S002",
+        "S005",
+        "S006",
+        "S009",
+        "S010",
+        "S011",
+        "S012"
+      ],
+      "description": "Heritage tour guide",
+      "experience_years": 5,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "name": "Omar Hassan",
+      "owner_user_id": "U002",
+      "photos": [
+        {
+          "url": "/assets/images/sites/S001_1_20261211_175733_458541.jpg",
+          "title": "File:Old City of Hebron.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Old_City_of_Hebron.jpg",
+          "author": "بدارين",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2015-09-08 10:13:02",
+          "site_id": "S001",
+          "subject_type": "service_area",
+          "illustrative": true,
+          "caption_en": "Heritage site in the service area",
+          "caption_ar": "موقع تراثي ضمن منطقة الخدمة"
+        },
+        {
+          "url": "/assets/images/cities/C001.jpg",
+          "title": "File:Hebron Citadel and Ibrahimi Mosque.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hebron_Citadel_and_Ibrahimi_Mosque.jpg",
+          "author": "Rajab Edrees",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "site_id": "S002",
+          "subject_type": "service_area",
+          "illustrative": true,
+          "caption_en": "Heritage site in the service area",
+          "caption_ar": "موقع تراثي ضمن منطقة الخدمة"
+        }
+      ],
+      "services": [
+        "Walking Tours"
+      ],
+      "type": "guide",
+      "description_ar": "مرشد سياحي ضمن البيانات التجريبية يقدم جولات في البلدة القديمة في الخليل والمعالم الدينية والأسواق الشعبية.",
+      "description_en": "Demo local guide offering heritage tours through Hebron's historic streets, religious landmarks and traditional markets.",
+      "name_ar": "عمر حسن",
+      "services_ar": [
+        "جولات المشي التراثية",
+        "شرح تاريخ المعالم",
+        "جولات الأسواق الشعبية"
+      ],
+      "services_en": [
+        "Heritage walking tours",
+        "Historical interpretation",
+        "Traditional market tours"
+      ]
+    },
+    {
+      "_id": "G002",
+      "city_id": "C002",
+      "covered_sites": [
+        "S003",
+        "S004",
+        "S007",
+        "S008",
+        "S013",
+        "S014"
+      ],
+      "description": "Historical and religious tours",
+      "experience_years": 4,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "name": "Yousef Ahmad",
+      "owner_user_id": "U004",
+      "photos": [
+        {
+          "url": "/assets/images/cities/C002.jpg",
+          "title": "File:Church of Nativity.JPG",
+          "source": "https://commons.wikimedia.org/wiki/File:Church_of_Nativity.JPG",
+          "author": "Rudolph.A.furtado",
+          "license": "Public domain",
+          "license_url": "",
+          "site_id": "S003",
+          "subject_type": "service_area",
+          "illustrative": true,
+          "caption_en": "Heritage site in the service area",
+          "caption_ar": "موقع تراثي ضمن منطقة الخدمة"
+        },
+        {
+          "url": "/assets/images/sites/S004_1_20261211_175741_816367.jpg",
+          "title": "File:Palestine, Bethlehem, (Old city).jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Palestine,_Bethlehem,_(Old_city).jpg",
+          "author": "Britchi Mirela",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2014-10-22 09:48:10",
+          "site_id": "S004",
+          "subject_type": "service_area",
+          "illustrative": true,
+          "caption_en": "Heritage site in the service area",
+          "caption_ar": "موقع تراثي ضمن منطقة الخدمة"
+        }
+      ],
+      "services": [
+        "Guided Tours"
+      ],
+      "type": "guide",
+      "description_ar": "مرشد سياحي ضمن البيانات التجريبية يقدم جولات ثقافية ودينية في بيت لحم.",
+      "description_en": "Demo heritage guide offering cultural and religious tours in Bethlehem.",
+      "name_ar": "يوسف أحمد",
+      "services_ar": [
+        "جولات ثقافية",
+        "جولات التراث الديني",
+        "جولات البلدة القديمة"
+      ],
+      "services_en": [
+        "Cultural tours",
+        "Religious heritage tours",
+        "Old city walking tours"
+      ]
+    },
+    {
+      "_id": "H001",
+      "city_id": "C001",
+      "currency": "ILS",
+      "description": "Traditional Palestinian accommodation",
+      "name": "Heritage Guesthouse",
+      "owner_user_id": "U003",
+      "photos": [
+        {
+          "url": "/assets/images/sites/S001_1_20261211_175733_458541.jpg",
+          "title": "File:Old City of Hebron.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Old_City_of_Hebron.jpg",
+          "author": "بدارين",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "date": "2015-09-08 10:13:02",
+          "site_id": "S001",
+          "subject_type": "service_area",
+          "illustrative": true,
+          "caption_en": "Heritage site in the service area",
+          "caption_ar": "موقع تراثي ضمن منطقة الخدمة"
+        },
+        {
+          "url": "/assets/images/cities/C001.jpg",
+          "title": "File:Hebron Citadel and Ibrahimi Mosque.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hebron_Citadel_and_Ibrahimi_Mosque.jpg",
+          "author": "Rajab Edrees",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+          "site_id": "S002",
+          "subject_type": "service_area",
+          "illustrative": true,
+          "caption_en": "Heritage site in the service area",
+          "caption_ar": "موقع تراثي ضمن منطقة الخدمة"
+        }
+      ],
+      "price_per_night": 150,
+      "rooms": 5,
+      "services": [
+        "WiFi",
+        "Breakfast"
+      ],
+      "type": "guesthouse",
+      "description_ar": "بيت ضيافة ضمن البيانات التجريبية يوفر الإقامة لزوار مدينة الخليل.",
+      "description_en": "Demo guesthouse offering accommodation for visitors exploring Hebron.",
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "name_ar": "بيت الضيافة التراثي",
+      "services_ar": [
+        "إقامة الزوار",
+        "حجز الغرف",
+        "معلومات عن التراث المحلي"
+      ],
+      "services_en": [
+        "Guest accommodation",
+        "Room reservations",
+        "Local heritage information"
+      ]
+    }
+  ],
+  "tours": [
+    {
+      "_id": "T001",
+      "available_seats": 14,
+      "capacity": 15,
+      "currency": "ILS",
+      "duration_minutes": 180,
+      "guide_id": "G001",
+      "name": "Hebron Heritage Tour",
+      "price": 80,
+      "scheduled_at": {
+        "$date": "2026-10-15T09:00:00Z"
+      },
+      "site_ids": [
+        "S001",
+        "S002"
+      ]
+    },
+    {
+      "_id": "T002",
+      "available_seats": 9,
+      "capacity": 10,
+      "currency": "ILS",
+      "duration_minutes": 120,
+      "guide_id": "G002",
+      "name": "Bethlehem Cultural Tour",
+      "price": 100,
+      "scheduled_at": {
+        "$date": "2026-11-10T09:00:00Z"
+      },
+      "site_ids": [
+        "S003",
+        "S004"
+      ]
+    },
+    {
+      "_id": "T003",
+      "available_seats": 8,
+      "capacity": 12,
+      "currency": "ILS",
+      "duration_minutes": 120,
+      "guide_id": "G001",
+      "name": "Hebron Walking Tour",
+      "price": 70,
+      "scheduled_at": {
+        "$date": "2026-12-20T09:00:00Z"
+      },
+      "site_ids": [
+        "S001",
+        "S002"
+      ]
+    },
+    {
+      "_id": "T35d7ddad7d73486991710bfa9daf84b9",
+      "name": "[DEMO] Historical Tour 1",
+      "guide_id": "G001",
+      "site_ids": [
+        "S001",
+        "S002"
+      ],
+      "price": 80,
+      "currency": "ILS",
+      "duration_minutes": 180,
+      "scheduled_at": {
+        "$date": "2026-11-11T16:25:05.232Z"
+      },
+      "capacity": 10,
+      "available_seats": 0,
+      "source_tour_id": "T001",
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "Tb2b774a77b914d0b9316ce8676240073",
+      "name": "[DEMO] Historical Tour 2",
+      "guide_id": "G002",
+      "site_ids": [
+        "S003",
+        "S004"
+      ],
+      "price": 100,
+      "currency": "ILS",
+      "duration_minutes": 120,
+      "scheduled_at": {
+        "$date": "2026-11-26T16:25:05.232Z"
+      },
+      "capacity": 10,
+      "available_seats": 0,
+      "source_tour_id": "T002",
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "TDEMO-C001-1",
+      "name": "Hebron Walking Tour",
+      "name_en": "Hebron Walking Tour",
+      "name_ar": "جولة مشي في الخليل",
+      "guide_id": "G001",
+      "site_ids": [
+        "S001"
+      ],
+      "price": 35,
+      "currency": "ILS",
+      "duration_minutes": 60,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-15T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C001-2",
+      "name": "Hebron Cultural Tour",
+      "name_en": "Hebron Cultural Tour",
+      "name_ar": "جولة ثقافية في الخليل",
+      "guide_id": "G001",
+      "site_ids": [
+        "S001",
+        "S002"
+      ],
+      "price": 55,
+      "currency": "ILS",
+      "duration_minutes": 120,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-22T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C001-3",
+      "name": "Hebron Historical Tour",
+      "name_en": "Hebron Historical Tour",
+      "name_ar": "جولة تاريخية في الخليل",
+      "guide_id": "G001",
+      "site_ids": [
+        "S001",
+        "S002"
+      ],
+      "price": 75,
+      "currency": "ILS",
+      "duration_minutes": 180,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-29T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C001-4",
+      "name": "Hebron Heritage Tour",
+      "name_en": "Hebron Heritage Tour",
+      "name_ar": "جولة تراثية في الخليل",
+      "guide_id": "G001",
+      "site_ids": [
+        "S001",
+        "S002"
+      ],
+      "price": 95,
+      "currency": "ILS",
+      "duration_minutes": 240,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2027-01-05T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C002-1",
+      "name": "Bethlehem Walking Tour",
+      "name_en": "Bethlehem Walking Tour",
+      "name_ar": "جولة مشي في بيت لحم",
+      "guide_id": "G002",
+      "site_ids": [
+        "S003"
+      ],
+      "price": 35,
+      "currency": "ILS",
+      "duration_minutes": 60,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-16T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C002-2",
+      "name": "Bethlehem Cultural Tour",
+      "name_en": "Bethlehem Cultural Tour",
+      "name_ar": "جولة ثقافية في بيت لحم",
+      "guide_id": "G002",
+      "site_ids": [
+        "S003",
+        "S004"
+      ],
+      "price": 55,
+      "currency": "ILS",
+      "duration_minutes": 120,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-23T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C002-3",
+      "name": "Bethlehem Historical Tour",
+      "name_en": "Bethlehem Historical Tour",
+      "name_ar": "جولة تاريخية في بيت لحم",
+      "guide_id": "G002",
+      "site_ids": [
+        "S003",
+        "S004"
+      ],
+      "price": 75,
+      "currency": "ILS",
+      "duration_minutes": 180,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-30T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C002-4",
+      "name": "Bethlehem Heritage Tour",
+      "name_en": "Bethlehem Heritage Tour",
+      "name_ar": "جولة تراثية في بيت لحم",
+      "guide_id": "G002",
+      "site_ids": [
+        "S003",
+        "S004"
+      ],
+      "price": 95,
+      "currency": "ILS",
+      "duration_minutes": 240,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2027-01-06T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C003-1",
+      "name": "Jericho Walking Tour",
+      "name_en": "Jericho Walking Tour",
+      "name_ar": "جولة مشي في أريحا",
+      "guide_id": "G001",
+      "site_ids": [
+        "S005"
+      ],
+      "price": 35,
+      "currency": "ILS",
+      "duration_minutes": 60,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-17T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C003-2",
+      "name": "Jericho Cultural Tour",
+      "name_en": "Jericho Cultural Tour",
+      "name_ar": "جولة ثقافية في أريحا",
+      "guide_id": "G001",
+      "site_ids": [
+        "S005",
+        "S006"
+      ],
+      "price": 55,
+      "currency": "ILS",
+      "duration_minutes": 120,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-24T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C003-3",
+      "name": "Jericho Historical Tour",
+      "name_en": "Jericho Historical Tour",
+      "name_ar": "جولة تاريخية في أريحا",
+      "guide_id": "G001",
+      "site_ids": [
+        "S005",
+        "S006"
+      ],
+      "price": 75,
+      "currency": "ILS",
+      "duration_minutes": 180,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-31T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C003-4",
+      "name": "Jericho Heritage Tour",
+      "name_en": "Jericho Heritage Tour",
+      "name_ar": "جولة تراثية في أريحا",
+      "guide_id": "G001",
+      "site_ids": [
+        "S005",
+        "S006"
+      ],
+      "price": 95,
+      "currency": "ILS",
+      "duration_minutes": 240,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2027-01-07T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C004-1",
+      "name": "Nablus Walking Tour",
+      "name_en": "Nablus Walking Tour",
+      "name_ar": "جولة مشي في نابلس",
+      "guide_id": "G002",
+      "site_ids": [
+        "S007"
+      ],
+      "price": 35,
+      "currency": "ILS",
+      "duration_minutes": 60,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-18T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C004-2",
+      "name": "Nablus Cultural Tour",
+      "name_en": "Nablus Cultural Tour",
+      "name_ar": "جولة ثقافية في نابلس",
+      "guide_id": "G002",
+      "site_ids": [
+        "S007",
+        "S008"
+      ],
+      "price": 55,
+      "currency": "ILS",
+      "duration_minutes": 120,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-25T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C004-3",
+      "name": "Nablus Historical Tour",
+      "name_en": "Nablus Historical Tour",
+      "name_ar": "جولة تاريخية في نابلس",
+      "guide_id": "G002",
+      "site_ids": [
+        "S007",
+        "S008"
+      ],
+      "price": 75,
+      "currency": "ILS",
+      "duration_minutes": 180,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2027-01-01T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C004-4",
+      "name": "Nablus Heritage Tour",
+      "name_en": "Nablus Heritage Tour",
+      "name_ar": "جولة تراثية في نابلس",
+      "guide_id": "G002",
+      "site_ids": [
+        "S007",
+        "S008"
+      ],
+      "price": 95,
+      "currency": "ILS",
+      "duration_minutes": 240,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2027-01-08T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C005-1",
+      "name": "Jerusalem Walking Tour",
+      "name_en": "Jerusalem Walking Tour",
+      "name_ar": "جولة مشي في القدس",
+      "guide_id": "G001",
+      "site_ids": [
+        "S009"
+      ],
+      "price": 35,
+      "currency": "ILS",
+      "duration_minutes": 60,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-19T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C005-2",
+      "name": "Jerusalem Cultural Tour",
+      "name_en": "Jerusalem Cultural Tour",
+      "name_ar": "جولة ثقافية في القدس",
+      "guide_id": "G001",
+      "site_ids": [
+        "S009",
+        "S010",
+        "S011",
+        "S012"
+      ],
+      "price": 55,
+      "currency": "ILS",
+      "duration_minutes": 120,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-26T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C005-3",
+      "name": "Jerusalem Historical Tour",
+      "name_en": "Jerusalem Historical Tour",
+      "name_ar": "جولة تاريخية في القدس",
+      "guide_id": "G001",
+      "site_ids": [
+        "S009",
+        "S010",
+        "S011",
+        "S012"
+      ],
+      "price": 75,
+      "currency": "ILS",
+      "duration_minutes": 180,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2027-01-02T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C005-4",
+      "name": "Jerusalem Heritage Tour",
+      "name_en": "Jerusalem Heritage Tour",
+      "name_ar": "جولة تراثية في القدس",
+      "guide_id": "G001",
+      "site_ids": [
+        "S009",
+        "S010",
+        "S011",
+        "S012"
+      ],
+      "price": 95,
+      "currency": "ILS",
+      "duration_minutes": 240,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2027-01-09T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C006-1",
+      "name": "Ramallah Walking Tour",
+      "name_en": "Ramallah Walking Tour",
+      "name_ar": "جولة مشي في رام الله",
+      "guide_id": "G002",
+      "site_ids": [
+        "S013"
+      ],
+      "price": 35,
+      "currency": "ILS",
+      "duration_minutes": 60,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-20T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C006-2",
+      "name": "Ramallah Cultural Tour",
+      "name_en": "Ramallah Cultural Tour",
+      "name_ar": "جولة ثقافية في رام الله",
+      "guide_id": "G002",
+      "site_ids": [
+        "S013",
+        "S014"
+      ],
+      "price": 55,
+      "currency": "ILS",
+      "duration_minutes": 120,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2026-12-27T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C006-3",
+      "name": "Ramallah Historical Tour",
+      "name_en": "Ramallah Historical Tour",
+      "name_ar": "جولة تاريخية في رام الله",
+      "guide_id": "G002",
+      "site_ids": [
+        "S013",
+        "S014"
+      ],
+      "price": 75,
+      "currency": "ILS",
+      "duration_minutes": 180,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2027-01-03T09:00:00Z"
+      },
+      "synthetic": true
+    },
+    {
+      "_id": "TDEMO-C006-4",
+      "name": "Ramallah Heritage Tour",
+      "name_en": "Ramallah Heritage Tour",
+      "name_ar": "جولة تراثية في رام الله",
+      "guide_id": "G002",
+      "site_ids": [
+        "S013",
+        "S014"
+      ],
+      "price": 95,
+      "currency": "ILS",
+      "duration_minutes": 240,
+      "capacity": 20,
+      "available_seats": 20,
+      "scheduled_at": {
+        "$date": "2027-01-10T09:00:00Z"
+      },
+      "synthetic": true
+    }
+  ],
+  "bookings": [
+    {
+      "_id": "B001",
+      "created_at": {
+        "$date": "2026-10-10T08:00:00Z"
+      },
+      "currency": "ILS",
+      "participants": 1,
+      "scheduled_at": {
+        "$date": "2026-10-15T09:00:00Z"
+      },
+      "status": "completed",
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-10-10T08:00:00Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-10-10T09:00:00Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-10-15T12:00:00Z"
+          }
+        }
+      ],
+      "target_id": "T001",
+      "total_price": 80,
+      "type": "tour",
+      "visitor_id": "V001"
+    },
+    {
+      "_id": "B002",
+      "created_at": {
+        "$date": "2026-11-05T08:00:00Z"
+      },
+      "currency": "ILS",
+      "participants": 1,
+      "scheduled_at": {
+        "$date": "2026-11-10T09:00:00Z"
+      },
+      "status": "completed",
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-05T08:00:00Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-06T08:00:00Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-10T11:00:00Z"
+          }
+        }
+      ],
+      "target_id": "T002",
+      "total_price": 100,
+      "type": "tour",
+      "visitor_id": "V002"
+    },
+    {
+      "_id": "B003",
+      "check_in": "2026-12-20",
+      "check_out": "2026-12-22",
+      "created_at": {
+        "$date": "2026-12-06T08:00:00Z"
+      },
+      "currency": "ILS",
+      "guests": 2,
+      "rooms_requested": 1,
+      "status": "requested",
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-12-06T08:00:00Z"
+          }
+        }
+      ],
+      "target_id": "H001",
+      "total_price": 300,
+      "type": "stay",
+      "visitor_id": "V003"
+    },
+    {
+      "_id": "Bd3c1b660f4c348e78f145cfee29d9e58",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "type": "tour",
+      "target_id": "T003",
+      "status": "cancelled",
+      "currency": "ILS",
+      "created_at": {
+        "$date": "2026-12-07T12:21:26.835Z"
+      },
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-12-07T12:21:26.835Z"
+          }
+        },
+        {
+          "status": "cancelled",
+          "timestamp": {
+            "$date": "2026-12-07T12:23:28.040Z"
+          }
+        }
+      ],
+      "participants": 1,
+      "provider_id": "G001",
+      "scheduled_at": {
+        "$date": "2026-12-20T09:00:00Z"
+      },
+      "total_price": 70.0
+    },
+    {
+      "_id": "B7cb45306e07c494192717e48b968f7a6",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "type": "tour",
+      "target_id": "T003",
+      "status": "cancelled",
+      "currency": "ILS",
+      "created_at": {
+        "$date": "2026-12-07T14:15:10.636Z"
+      },
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-12-07T14:15:10.636Z"
+          }
+        },
+        {
+          "status": "cancelled",
+          "timestamp": {
+            "$date": "2026-12-07T16:19:08.869Z"
+          }
+        }
+      ],
+      "participants": 1,
+      "provider_id": "G001",
+      "scheduled_at": {
+        "$date": "2026-12-20T09:00:00Z"
+      },
+      "total_price": 70.0
+    },
+    {
+      "_id": "B538bef2c8df84fcf95430bde72f1d8c2",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "type": "tour",
+      "target_id": "T003",
+      "status": "completed",
+      "currency": "ILS",
+      "created_at": {
+        "$date": "2026-12-07T15:46:31.887Z"
+      },
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-12-07T15:46:31.887Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-12-07T16:19:28.297Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-12-07T16:19:30.063Z"
+          }
+        }
+      ],
+      "participants": 1,
+      "provider_id": "G001",
+      "scheduled_at": {
+        "$date": "2026-12-20T09:00:00Z"
+      },
+      "total_price": 70.0
+    },
+    {
+      "_id": "B8c4769de37a74a63a870e72c7442eb0d",
+      "visitor_id": "V6c03cc5803b04f46b144cb392665d6ba",
+      "type": "tour",
+      "target_id": "T003",
+      "status": "completed",
+      "currency": "ILS",
+      "created_at": {
+        "$date": "2026-12-07T15:50:31.003Z"
+      },
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-12-07T15:50:31.003Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-12-07T16:19:34.637Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-12-07T16:19:35.460Z"
+          }
+        }
+      ],
+      "participants": 1,
+      "provider_id": "G001",
+      "scheduled_at": {
+        "$date": "2026-12-20T09:00:00Z"
+      },
+      "total_price": 70.0
+    },
+    {
+      "_id": "B99175f775fd54e0f81e7baf7f2669e77",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "type": "tour",
+      "target_id": "T003",
+      "status": "cancelled",
+      "currency": "ILS",
+      "created_at": {
+        "$date": "2026-12-07T16:18:24.142Z"
+      },
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-12-07T16:18:24.142Z"
+          }
+        },
+        {
+          "status": "cancelled",
+          "timestamp": {
+            "$date": "2026-12-07T16:19:09.760Z"
+          }
+        }
+      ],
+      "participants": 1,
+      "provider_id": "G001",
+      "scheduled_at": {
+        "$date": "2026-12-20T09:00:00Z"
+      },
+      "total_price": 70.0
+    },
+    {
+      "_id": "Ba4eebfff592e46e48083ad23dadb9c2f",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "type": "tour",
+      "target_id": "T003",
+      "status": "completed",
+      "currency": "ILS",
+      "created_at": {
+        "$date": "2026-12-07T16:24:35.706Z"
+      },
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-12-07T16:24:35.706Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-12-07T16:31:30.659Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-12-07T16:31:31.530Z"
+          }
+        }
+      ],
+      "participants": 1,
+      "provider_id": "G001",
+      "scheduled_at": {
+        "$date": "2026-12-20T09:00:00Z"
+      },
+      "total_price": 70.0
+    },
+    {
+      "_id": "B3edd406addb2424189f5ea314d4cb2af",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "type": "tour",
+      "target_id": "T003",
+      "status": "completed",
+      "currency": "ILS",
+      "created_at": {
+        "$date": "2026-12-11T15:46:55.308Z"
+      },
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-12-11T15:46:55.308Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-12-11T15:47:24.954Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-12-11T15:47:25.906Z"
+          }
+        }
+      ],
+      "participants": 1,
+      "provider_id": "G001",
+      "scheduled_at": {
+        "$date": "2026-12-20T09:00:00Z"
+      },
+      "total_price": 70.0
+    },
+    {
+      "_id": "B3ab5f071c997411baa5fc85d81697886",
+      "visitor_id": "Va35720b9beab42518a783b07da913ddf",
+      "provider_id": "G001",
+      "target_id": "T35d7ddad7d73486991710bfa9daf84b9",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 80,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-11T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-09T16:25:05.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-09T16:25:05.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-09T18:25:05.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-11T19:25:05.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B874be7bfad4c4fd69f77cf32d264351e",
+      "visitor_id": "Vfc207125fc174b3d9aa14d0d15779da2",
+      "provider_id": "G001",
+      "target_id": "T35d7ddad7d73486991710bfa9daf84b9",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 80,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-11T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-01T16:25:04.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-01T16:25:04.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-01T18:25:04.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-11T19:25:06.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B20adf5a2f72f4507974c475855434135",
+      "visitor_id": "Vdd0f273b98e04e35bb87d1c2cce995d8",
+      "provider_id": "G001",
+      "target_id": "T35d7ddad7d73486991710bfa9daf84b9",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 80,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-11T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-06T16:25:03.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-06T16:25:03.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-06T18:25:03.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-11T19:25:07.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "Bbce1ecb7a8b44083a7a99adef57c4759",
+      "visitor_id": "Vf2ddafafaca345f490e310287566fff2",
+      "provider_id": "G001",
+      "target_id": "T35d7ddad7d73486991710bfa9daf84b9",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 80,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-11T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-10-29T16:25:02.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-10-29T16:25:02.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-10-29T18:25:02.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-11T19:25:08.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B7cbc3f3cf9494694a3cab5909b2bb42b",
+      "visitor_id": "Va3f71daca2bf48d990608243b0056fe6",
+      "provider_id": "G001",
+      "target_id": "T35d7ddad7d73486991710bfa9daf84b9",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 80,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-11T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-10-30T16:25:01.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-10-30T16:25:01.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-10-30T18:25:01.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-11T19:25:09.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B4d973e1c71fe4d03a6f3408b1d0b7fe1",
+      "visitor_id": "Vad962d3372dd4265a3488a01d4181448",
+      "provider_id": "G001",
+      "target_id": "T35d7ddad7d73486991710bfa9daf84b9",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 80,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-11T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-10-29T16:25:00.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-10-29T16:25:00.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-10-29T18:25:00.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-11T19:25:10.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B8b2f26f002dc418eb921331719baa5b0",
+      "visitor_id": "V7bd369d6fe4248f29f1bc0d1c293d7f9",
+      "provider_id": "G001",
+      "target_id": "T35d7ddad7d73486991710bfa9daf84b9",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 80,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-11T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-01T16:24:59.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-01T16:24:59.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-01T18:24:59.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-11T19:25:11.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B166241fd1d7c47fe8c2dfab1a4169500",
+      "visitor_id": "Vfa353ca749a34bceaa26663211541b34",
+      "provider_id": "G001",
+      "target_id": "T35d7ddad7d73486991710bfa9daf84b9",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 80,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-11T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-03T16:24:58.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-03T16:24:58.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-03T18:24:58.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-11T19:25:12.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B820e3dab65074c26ae6409f4d8c3dbc4",
+      "visitor_id": "Vbad56dbc9c2a4ba8992e1980dc5bcd70",
+      "provider_id": "G001",
+      "target_id": "T35d7ddad7d73486991710bfa9daf84b9",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 80,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-11T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-06T16:24:57.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-06T16:24:57.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-06T18:24:57.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-11T19:25:13.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B0702a136168044f3a2a17b3214a62e04",
+      "visitor_id": "V0975d4edd64b4486b7531ec31578803a",
+      "provider_id": "G001",
+      "target_id": "T35d7ddad7d73486991710bfa9daf84b9",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 80,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-11T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-02T16:24:56.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-02T16:24:56.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-02T18:24:56.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-11T19:25:14.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "Bd60d63d16da149ac81c14533ae580408",
+      "visitor_id": "Va35720b9beab42518a783b07da913ddf",
+      "provider_id": "G002",
+      "target_id": "Tb2b774a77b914d0b9316ce8676240073",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 100,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-26T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-15T16:24:55.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-15T16:24:55.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-15T18:24:55.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-26T18:25:15.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B53db3af8d78d4406afea214e7f38dbdd",
+      "visitor_id": "Vfc207125fc174b3d9aa14d0d15779da2",
+      "provider_id": "G002",
+      "target_id": "Tb2b774a77b914d0b9316ce8676240073",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 100,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-26T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-20T16:24:54.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-20T16:24:54.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-20T18:24:54.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-26T18:25:16.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "Be099e3cf6e6d45b7b3f716d293d1541e",
+      "visitor_id": "Vdd0f273b98e04e35bb87d1c2cce995d8",
+      "provider_id": "G002",
+      "target_id": "Tb2b774a77b914d0b9316ce8676240073",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 100,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-26T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-12T16:24:53.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-12T16:24:53.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-12T18:24:53.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-26T18:25:17.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B87fd3418b5134ce780f9e505b0baf620",
+      "visitor_id": "Vf2ddafafaca345f490e310287566fff2",
+      "provider_id": "G002",
+      "target_id": "Tb2b774a77b914d0b9316ce8676240073",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 100,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-26T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-24T16:24:52.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-24T16:24:52.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-24T18:24:52.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-26T18:25:18.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B5a072db8cffe4dfa9482d861a9d96dcf",
+      "visitor_id": "Va3f71daca2bf48d990608243b0056fe6",
+      "provider_id": "G002",
+      "target_id": "Tb2b774a77b914d0b9316ce8676240073",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 100,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-26T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-12T16:24:51.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-12T16:24:51.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-12T18:24:51.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-26T18:25:19.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "Be158f7a25e03480f8405f5820dec309a",
+      "visitor_id": "Vad962d3372dd4265a3488a01d4181448",
+      "provider_id": "G002",
+      "target_id": "Tb2b774a77b914d0b9316ce8676240073",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 100,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-26T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-12T16:24:50.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-12T16:24:50.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-12T18:24:50.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-26T18:25:20.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B3127e0643cb64e2a966394acb697b548",
+      "visitor_id": "V7bd369d6fe4248f29f1bc0d1c293d7f9",
+      "provider_id": "G002",
+      "target_id": "Tb2b774a77b914d0b9316ce8676240073",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 100,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-26T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-22T16:24:49.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-22T16:24:49.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-22T18:24:49.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-26T18:25:21.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B704c8f79a46e4e1d84a304940c0bbaa4",
+      "visitor_id": "Vfa353ca749a34bceaa26663211541b34",
+      "provider_id": "G002",
+      "target_id": "Tb2b774a77b914d0b9316ce8676240073",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 100,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-26T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-13T16:24:48.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-13T16:24:48.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-13T18:24:48.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-26T18:25:22.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B34531a6ba95e480aa9284f0811a6516e",
+      "visitor_id": "Vbad56dbc9c2a4ba8992e1980dc5bcd70",
+      "provider_id": "G002",
+      "target_id": "Tb2b774a77b914d0b9316ce8676240073",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 100,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-26T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-18T16:24:47.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-18T16:24:47.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-18T18:24:47.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-26T18:25:23.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B35718f9cf79543d2bae8ff7cb8f043ad",
+      "visitor_id": "V0975d4edd64b4486b7531ec31578803a",
+      "provider_id": "G002",
+      "target_id": "Tb2b774a77b914d0b9316ce8676240073",
+      "type": "tour",
+      "participants": 1,
+      "total_price": 100,
+      "currency": "ILS",
+      "scheduled_at": {
+        "$date": "2026-11-26T16:25:05.232Z"
+      },
+      "created_at": {
+        "$date": "2026-11-19T16:24:46.232Z"
+      },
+      "status": "completed",
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-11-19T16:24:46.232Z"
+          }
+        },
+        {
+          "status": "confirmed",
+          "timestamp": {
+            "$date": "2026-11-19T18:24:46.232Z"
+          }
+        },
+        {
+          "status": "completed",
+          "timestamp": {
+            "$date": "2026-11-26T18:25:24.232Z"
+          }
+        }
+      ],
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "B9ff887b8430f460da89e179eb5d14c9a",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "type": "stay",
+      "target_id": "H001",
+      "status": "cancelled",
+      "currency": "ILS",
+      "created_at": {
+        "$date": "2026-12-11T17:16:37.670Z"
+      },
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-12-11T17:16:37.670Z"
+          }
+        },
+        {
+          "status": "cancelled",
+          "timestamp": {
+            "$date": "2026-12-11T17:20:01.527Z"
+          }
+        }
+      ],
+      "provider_id": "H001",
+      "rooms": 1,
+      "guests": 2,
+      "check_in": "2026-12-20",
+      "check_out": "2026-12-22",
+      "reserved_dates": [
+        "2026-12-20",
+        "2026-12-21"
+      ],
+      "total_price": 300.0
+    },
+    {
+      "_id": "Ba8cd3d5d08cf4b4d8f584f326ebe8b5a",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "type": "tour",
+      "target_id": "T003",
+      "status": "cancelled",
+      "currency": "ILS",
+      "created_at": {
+        "$date": "2026-12-11T17:17:03.512Z"
+      },
+      "inventory_reserved": true,
+      "status_history": [
+        {
+          "status": "requested",
+          "timestamp": {
+            "$date": "2026-12-11T17:17:03.512Z"
+          }
+        },
+        {
+          "status": "cancelled",
+          "timestamp": {
+            "$date": "2026-12-11T17:22:32.992Z"
+          }
+        }
+      ],
+      "participants": 1,
+      "provider_id": "G001",
+      "scheduled_at": {
+        "$date": "2026-12-20T09:00:00Z"
+      },
+      "total_price": 70.0
+    }
+  ],
+  "visits": [
+    {
+      "_id": "VS001",
+      "booking_id": "B001",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-10-15T09:30:00Z"
+      },
+      "visitor_id": "V001"
+    },
+    {
+      "_id": "VS002",
+      "booking_id": "B001",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-10-15T11:00:00Z"
+      },
+      "visitor_id": "V001"
+    },
+    {
+      "_id": "VS003",
+      "booking_id": "B002",
+      "site_id": "S003",
+      "visited_at": {
+        "$date": "2026-11-10T09:30:00Z"
+      },
+      "visitor_id": "V002"
+    },
+    {
+      "_id": "VS004",
+      "booking_id": "B002",
+      "site_id": "S004",
+      "visited_at": {
+        "$date": "2026-11-10T10:30:00Z"
+      },
+      "visitor_id": "V002"
+    },
+    {
+      "_id": "VS8364bbba4ed3402a96767de0b24620b7",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "booking_id": "B538bef2c8df84fcf95430bde72f1d8c2",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-12-07T16:19:30.069Z"
+      }
+    },
+    {
+      "_id": "VSa8df6b9a8725456ab5e3b13c078d1c45",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "booking_id": "B538bef2c8df84fcf95430bde72f1d8c2",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-12-07T16:19:30.080Z"
+      }
+    },
+    {
+      "_id": "VS985be79cef354df8a92f714f54602332",
+      "visitor_id": "V6c03cc5803b04f46b144cb392665d6ba",
+      "booking_id": "B8c4769de37a74a63a870e72c7442eb0d",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-12-07T16:19:35.467Z"
+      }
+    },
+    {
+      "_id": "VS86a0a6f881274a8ab3529c8745600c26",
+      "visitor_id": "V6c03cc5803b04f46b144cb392665d6ba",
+      "booking_id": "B8c4769de37a74a63a870e72c7442eb0d",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-12-07T16:19:35.470Z"
+      }
+    },
+    {
+      "_id": "VS9a68ad96be8047ddb8d9ae9fe70e6bc5",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "booking_id": "Ba4eebfff592e46e48083ad23dadb9c2f",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-12-07T16:31:31.534Z"
+      }
+    },
+    {
+      "_id": "VS1e3719c4911841c7add920381f9d8883",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "booking_id": "Ba4eebfff592e46e48083ad23dadb9c2f",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-12-07T16:31:31.537Z"
+      }
+    },
+    {
+      "_id": "VS8ef52f86dbfe4690b8693bc3e909f80d",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "booking_id": "B3edd406addb2424189f5ea314d4cb2af",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-12-11T15:47:25.935Z"
+      }
+    },
+    {
+      "_id": "VS48da57293e984466afe19ca381bc5582",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "booking_id": "B3edd406addb2424189f5ea314d4cb2af",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-12-11T15:47:25.975Z"
+      }
+    },
+    {
+      "_id": "VS63b23805fb014aac9d8781592aa2d8a2",
+      "visitor_id": "Va35720b9beab42518a783b07da913ddf",
+      "booking_id": "B3ab5f071c997411baa5fc85d81697886",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-11-11T16:55:05.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VSe5cc90fc2beb4ff78fd923c8ff058ae2",
+      "visitor_id": "Va35720b9beab42518a783b07da913ddf",
+      "booking_id": "B3ab5f071c997411baa5fc85d81697886",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-11-11T17:55:05.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VSd5e6a484b07542f68b45029acd0c08cc",
+      "visitor_id": "Vfc207125fc174b3d9aa14d0d15779da2",
+      "booking_id": "B874be7bfad4c4fd69f77cf32d264351e",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-11-11T16:55:06.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS52f846cee9fa49f49f224023cbcc9b1f",
+      "visitor_id": "Vfc207125fc174b3d9aa14d0d15779da2",
+      "booking_id": "B874be7bfad4c4fd69f77cf32d264351e",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-11-11T17:55:06.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS2f1a2820720b4f32b0ebec6d66e75a6f",
+      "visitor_id": "Vdd0f273b98e04e35bb87d1c2cce995d8",
+      "booking_id": "B20adf5a2f72f4507974c475855434135",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-11-11T16:55:07.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS628cce10382f4ccea3bf1166a9e69ddb",
+      "visitor_id": "Vdd0f273b98e04e35bb87d1c2cce995d8",
+      "booking_id": "B20adf5a2f72f4507974c475855434135",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-11-11T17:55:07.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS4983a6eadb7741309a8f8fc2709d1fa5",
+      "visitor_id": "Vf2ddafafaca345f490e310287566fff2",
+      "booking_id": "Bbce1ecb7a8b44083a7a99adef57c4759",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-11-11T16:55:08.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS274088dd8bab4cfa9fc141510ca97f87",
+      "visitor_id": "Vf2ddafafaca345f490e310287566fff2",
+      "booking_id": "Bbce1ecb7a8b44083a7a99adef57c4759",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-11-11T17:55:08.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VSa589b06ea4b846739091fdf3130b8505",
+      "visitor_id": "Va3f71daca2bf48d990608243b0056fe6",
+      "booking_id": "B7cbc3f3cf9494694a3cab5909b2bb42b",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-11-11T16:55:09.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VSf1e509f12a284cc3a12ac8e484c8b2cb",
+      "visitor_id": "Va3f71daca2bf48d990608243b0056fe6",
+      "booking_id": "B7cbc3f3cf9494694a3cab5909b2bb42b",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-11-11T17:55:09.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VSc9a8da2ca4224cd9b2cd31f0941de26c",
+      "visitor_id": "Vad962d3372dd4265a3488a01d4181448",
+      "booking_id": "B4d973e1c71fe4d03a6f3408b1d0b7fe1",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-11-11T16:55:10.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS736ac156a7ea4a269862934d385fe995",
+      "visitor_id": "Vad962d3372dd4265a3488a01d4181448",
+      "booking_id": "B4d973e1c71fe4d03a6f3408b1d0b7fe1",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-11-11T17:55:10.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS6b47b56347564383b9f1143ac4a6ab40",
+      "visitor_id": "V7bd369d6fe4248f29f1bc0d1c293d7f9",
+      "booking_id": "B8b2f26f002dc418eb921331719baa5b0",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-11-11T16:55:11.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS43857220e5e14ed7ab14fc9c48a9c9c3",
+      "visitor_id": "V7bd369d6fe4248f29f1bc0d1c293d7f9",
+      "booking_id": "B8b2f26f002dc418eb921331719baa5b0",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-11-11T17:55:11.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS0dc79be1cb5b4b78b55adc9aa3f4a488",
+      "visitor_id": "Vfa353ca749a34bceaa26663211541b34",
+      "booking_id": "B166241fd1d7c47fe8c2dfab1a4169500",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-11-11T16:55:12.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS159cdfacdcbf47e89e0bc7780006fdf8",
+      "visitor_id": "Vfa353ca749a34bceaa26663211541b34",
+      "booking_id": "B166241fd1d7c47fe8c2dfab1a4169500",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-11-11T17:55:12.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS5d0ec799e2e94e998cbf35dd8099c39e",
+      "visitor_id": "Vbad56dbc9c2a4ba8992e1980dc5bcd70",
+      "booking_id": "B820e3dab65074c26ae6409f4d8c3dbc4",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-11-11T16:55:13.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS5cd6235898df490b903435e507d0a5f3",
+      "visitor_id": "Vbad56dbc9c2a4ba8992e1980dc5bcd70",
+      "booking_id": "B820e3dab65074c26ae6409f4d8c3dbc4",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-11-11T17:55:13.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS1d262d7eefc944c9af1b71cd7a71e47d",
+      "visitor_id": "V0975d4edd64b4486b7531ec31578803a",
+      "booking_id": "B0702a136168044f3a2a17b3214a62e04",
+      "site_id": "S001",
+      "visited_at": {
+        "$date": "2026-11-11T16:55:14.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VSf497ca1504b04428929df2fa243f4ffe",
+      "visitor_id": "V0975d4edd64b4486b7531ec31578803a",
+      "booking_id": "B0702a136168044f3a2a17b3214a62e04",
+      "site_id": "S002",
+      "visited_at": {
+        "$date": "2026-11-11T17:55:14.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS7306eceeff1c429f94aa0228a79342b9",
+      "visitor_id": "Va35720b9beab42518a783b07da913ddf",
+      "booking_id": "Bd60d63d16da149ac81c14533ae580408",
+      "site_id": "S003",
+      "visited_at": {
+        "$date": "2026-11-26T16:55:15.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS5d3b7dfa3da14c15830b89357babfee0",
+      "visitor_id": "Va35720b9beab42518a783b07da913ddf",
+      "booking_id": "Bd60d63d16da149ac81c14533ae580408",
+      "site_id": "S004",
+      "visited_at": {
+        "$date": "2026-11-26T17:55:15.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS077b552b9cd84f6ea1e7f75862004f68",
+      "visitor_id": "Vfc207125fc174b3d9aa14d0d15779da2",
+      "booking_id": "B53db3af8d78d4406afea214e7f38dbdd",
+      "site_id": "S003",
+      "visited_at": {
+        "$date": "2026-11-26T16:55:16.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS8963487f28504a9eb2cdad7712ac8f65",
+      "visitor_id": "Vfc207125fc174b3d9aa14d0d15779da2",
+      "booking_id": "B53db3af8d78d4406afea214e7f38dbdd",
+      "site_id": "S004",
+      "visited_at": {
+        "$date": "2026-11-26T17:55:16.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VSa48f73bf086b4226a908acd476eb573c",
+      "visitor_id": "Vdd0f273b98e04e35bb87d1c2cce995d8",
+      "booking_id": "Be099e3cf6e6d45b7b3f716d293d1541e",
+      "site_id": "S003",
+      "visited_at": {
+        "$date": "2026-11-26T16:55:17.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VSa9dbef9d5f4a4c0aa2a420e38d804b54",
+      "visitor_id": "Vdd0f273b98e04e35bb87d1c2cce995d8",
+      "booking_id": "Be099e3cf6e6d45b7b3f716d293d1541e",
+      "site_id": "S004",
+      "visited_at": {
+        "$date": "2026-11-26T17:55:17.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VSc788dffd0c5a4ef0a4f06d7b8ac2b424",
+      "visitor_id": "Vf2ddafafaca345f490e310287566fff2",
+      "booking_id": "B87fd3418b5134ce780f9e505b0baf620",
+      "site_id": "S003",
+      "visited_at": {
+        "$date": "2026-11-26T16:55:18.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS0afa4a9232a94bbfbfbde30db9b5f53f",
+      "visitor_id": "Vf2ddafafaca345f490e310287566fff2",
+      "booking_id": "B87fd3418b5134ce780f9e505b0baf620",
+      "site_id": "S004",
+      "visited_at": {
+        "$date": "2026-11-26T17:55:18.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS73fb2b8f6153442a81a8b8fff65f2b5d",
+      "visitor_id": "Va3f71daca2bf48d990608243b0056fe6",
+      "booking_id": "B5a072db8cffe4dfa9482d861a9d96dcf",
+      "site_id": "S003",
+      "visited_at": {
+        "$date": "2026-11-26T16:55:19.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS8ef43bffc0fe4c16a328bc563c0d7ac8",
+      "visitor_id": "Va3f71daca2bf48d990608243b0056fe6",
+      "booking_id": "B5a072db8cffe4dfa9482d861a9d96dcf",
+      "site_id": "S004",
+      "visited_at": {
+        "$date": "2026-11-26T17:55:19.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS4acba103876243c0882f86daff1de6cc",
+      "visitor_id": "Vad962d3372dd4265a3488a01d4181448",
+      "booking_id": "Be158f7a25e03480f8405f5820dec309a",
+      "site_id": "S003",
+      "visited_at": {
+        "$date": "2026-11-26T16:55:20.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS41e7701893fd4fe58e0df29bce24204b",
+      "visitor_id": "Vad962d3372dd4265a3488a01d4181448",
+      "booking_id": "Be158f7a25e03480f8405f5820dec309a",
+      "site_id": "S004",
+      "visited_at": {
+        "$date": "2026-11-26T17:55:20.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS27945d38ade34d5ca35bd2e096398730",
+      "visitor_id": "V7bd369d6fe4248f29f1bc0d1c293d7f9",
+      "booking_id": "B3127e0643cb64e2a966394acb697b548",
+      "site_id": "S003",
+      "visited_at": {
+        "$date": "2026-11-26T16:55:21.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VSe556da4613794d1bbf60e108473640cd",
+      "visitor_id": "V7bd369d6fe4248f29f1bc0d1c293d7f9",
+      "booking_id": "B3127e0643cb64e2a966394acb697b548",
+      "site_id": "S004",
+      "visited_at": {
+        "$date": "2026-11-26T17:55:21.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VSb51a7f9c7fcc47938b3f457bd7351b4a",
+      "visitor_id": "Vfa353ca749a34bceaa26663211541b34",
+      "booking_id": "B704c8f79a46e4e1d84a304940c0bbaa4",
+      "site_id": "S003",
+      "visited_at": {
+        "$date": "2026-11-26T16:55:22.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS672f0fb20ce5415a96d61252557823b4",
+      "visitor_id": "Vfa353ca749a34bceaa26663211541b34",
+      "booking_id": "B704c8f79a46e4e1d84a304940c0bbaa4",
+      "site_id": "S004",
+      "visited_at": {
+        "$date": "2026-11-26T17:55:22.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS9655073fe7af440abe0f9a28625dfc89",
+      "visitor_id": "Vbad56dbc9c2a4ba8992e1980dc5bcd70",
+      "booking_id": "B34531a6ba95e480aa9284f0811a6516e",
+      "site_id": "S003",
+      "visited_at": {
+        "$date": "2026-11-26T16:55:23.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS78ca4ca847bd409d96e75d58575055f1",
+      "visitor_id": "Vbad56dbc9c2a4ba8992e1980dc5bcd70",
+      "booking_id": "B34531a6ba95e480aa9284f0811a6516e",
+      "site_id": "S004",
+      "visited_at": {
+        "$date": "2026-11-26T17:55:23.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VS87e80d5b7d2a4cf0a7ab418520b2877f",
+      "visitor_id": "V0975d4edd64b4486b7531ec31578803a",
+      "booking_id": "B35718f9cf79543d2bae8ff7cb8f043ad",
+      "site_id": "S003",
+      "visited_at": {
+        "$date": "2026-11-26T16:55:24.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "VSd33eb29ba67844b79b0612a31f10cbd8",
+      "visitor_id": "V0975d4edd64b4486b7531ec31578803a",
+      "booking_id": "B35718f9cf79543d2bae8ff7cb8f043ad",
+      "site_id": "S004",
+      "visited_at": {
+        "$date": "2026-11-26T17:55:24.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    }
+  ],
+  "reviews": [
+    {
+      "_id": "R001",
+      "booking_id": "B001",
+      "comment": "I enjoyed the traditional markets and historic architecture.",
+      "created_at": {
+        "$date": "2026-10-15T13:00:00Z"
+      },
+      "rating": 5,
+      "target_id": "S001",
+      "target_type": "site",
+      "visitor_id": "V001"
+    },
+    {
+      "_id": "R002",
+      "booking_id": "B001",
+      "comment": "The guide explained the history very well.",
+      "created_at": {
+        "$date": "2026-10-15T13:10:00Z"
+      },
+      "rating": 5,
+      "target_id": "G001",
+      "target_type": "guide",
+      "visitor_id": "V001"
+    },
+    {
+      "_id": "R003",
+      "booking_id": "B002",
+      "comment": "A wonderful religious and historical experience.",
+      "created_at": {
+        "$date": "2026-11-10T12:00:00Z"
+      },
+      "rating": 4,
+      "target_id": "S003",
+      "target_type": "site",
+      "visitor_id": "V002"
+    },
+    {
+      "_id": "R9ee33a766c145ae88626199b6db61987",
+      "visitor_id": "V70bdb65c8de840829da8e78977818cd7",
+      "booking_id": "B538bef2c8df84fcf95430bde72f1d8c2",
+      "target_type": "site",
+      "target_id": "S001",
+      "rating": 5,
+      "comment": "جولة جميلة",
+      "created_at": {
+        "$date": "2026-12-07T16:21:17.102Z"
+      }
+    },
+    {
+      "_id": "R7537676471b84a829abadccf2b6ed4b9",
+      "visitor_id": "Vbad56dbc9c2a4ba8992e1980dc5bcd70",
+      "booking_id": "B820e3dab65074c26ae6409f4d8c3dbc4",
+      "target_type": "site",
+      "target_id": "S002",
+      "rating": 4,
+      "comment": "جولة جميلة ومعلومات مفيدة.",
+      "created_at": {
+        "$date": "2026-11-11T20:25:13.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "Rff50b2adbb9146faa54840d3bc7a9398",
+      "visitor_id": "Va3f71daca2bf48d990608243b0056fe6",
+      "booking_id": "B7cbc3f3cf9494694a3cab5909b2bb42b",
+      "target_type": "guide",
+      "target_id": "G001",
+      "rating": 3,
+      "comment": "تجربة مقبولة وتحتاج بعض التحسينات.",
+      "created_at": {
+        "$date": "2026-11-11T20:25:09.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "R82c71e5df3d949b9a86e9588a7d583ae",
+      "visitor_id": "V7bd369d6fe4248f29f1bc0d1c293d7f9",
+      "booking_id": "B8b2f26f002dc418eb921331719baa5b0",
+      "target_type": "site",
+      "target_id": "S001",
+      "rating": 5,
+      "comment": "تجربة رائعة للتعرف على التراث الفلسطيني.",
+      "created_at": {
+        "$date": "2026-11-11T20:25:11.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "R3a5473f8b523412cb9ea205cbae67ff5",
+      "visitor_id": "Va35720b9beab42518a783b07da913ddf",
+      "booking_id": "Bd60d63d16da149ac81c14533ae580408",
+      "target_type": "guide",
+      "target_id": "G002",
+      "rating": 3,
+      "comment": "تجربة مقبولة وتحتاج بعض التحسينات.",
+      "created_at": {
+        "$date": "2026-11-26T19:25:15.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "R23e2c0f9f8c74ec98a482bfad22f8d54",
+      "visitor_id": "Vf2ddafafaca345f490e310287566fff2",
+      "booking_id": "Bbce1ecb7a8b44083a7a99adef57c4759",
+      "target_type": "site",
+      "target_id": "S002",
+      "rating": 5,
+      "comment": "Excellent historical and cultural experience.",
+      "created_at": {
+        "$date": "2026-11-11T20:25:08.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "Re317051cf2ad4a06947b60a97fc49931",
+      "visitor_id": "Vfc207125fc174b3d9aa14d0d15779da2",
+      "booking_id": "B874be7bfad4c4fd69f77cf32d264351e",
+      "target_type": "guide",
+      "target_id": "G001",
+      "rating": 3,
+      "comment": "The visit was satisfactory.",
+      "created_at": {
+        "$date": "2026-11-11T20:25:06.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "R8833a49244ce483ba9103dac57bc13ba",
+      "visitor_id": "Vfa353ca749a34bceaa26663211541b34",
+      "booking_id": "B704c8f79a46e4e1d84a304940c0bbaa4",
+      "target_type": "site",
+      "target_id": "S004",
+      "rating": 4,
+      "comment": "An enjoyable heritage experience.",
+      "created_at": {
+        "$date": "2026-11-26T19:25:22.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    },
+    {
+      "_id": "R2e8254c9d8544fcfb718371c8ca731b8",
+      "visitor_id": "Va3f71daca2bf48d990608243b0056fe6",
+      "booking_id": "B5a072db8cffe4dfa9482d861a9d96dcf",
+      "target_type": "guide",
+      "target_id": "G002",
+      "rating": 4,
+      "comment": "An enjoyable heritage experience.",
+      "created_at": {
+        "$date": "2026-11-26T19:25:19.232Z"
+      },
+      "synthetic": true,
+      "synthetic_batch": "PILOT_eeccff631131"
+    }
+  ],
+  "stay_inventory": [
+    {
+      "_id": "H001_20261220",
+      "available_rooms": 5,
+      "date": "2026-12-20",
+      "guesthouse_id": "H001",
+      "total_rooms": 5
+    },
+    {
+      "_id": "H001_20261221",
+      "available_rooms": 5,
+      "date": "2026-12-21",
+      "guesthouse_id": "H001",
+      "total_rooms": 5
+    }
+  ]
+}

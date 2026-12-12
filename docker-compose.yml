@@ -1,0 +1,89 @@
+name: athar
+
+services:
+
+  # MongoDB - Node 1
+  mongodb:
+    image: mongo:8.0
+    container_name: athar_mongodb
+    restart: unless-stopped
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all"]
+    ports:
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+
+  # MongoDB - Node 2
+  mongodb2:
+    image: mongo:8.0
+    container_name: athar_mongodb2
+    restart: unless-stopped
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all", "--port", "27018"]
+    ports:
+      - "127.0.0.1:27018:27018"
+    volumes:
+      - mongodb2_data:/data/db
+
+  # MongoDB - Node 3
+  mongodb3:
+    image: mongo:8.0
+    container_name: athar_mongodb3
+    restart: unless-stopped
+    command: ["mongod", "--replSet", "rs0", "--bind_ip_all", "--port", "27019"]
+    ports:
+      - "127.0.0.1:27019:27019"
+    volumes:
+      - mongodb3_data:/data/db
+
+  # Redis
+  redis:
+    image: redis:7.4
+    container_name: athar_redis
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes", "--requirepass", "${REDIS_PASSWORD}"]
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - redis_data:/data
+
+  # Neo4j
+  neo4j:
+    image: neo4j:5.26-community
+    container_name: athar_neo4j
+    restart: unless-stopped
+    environment:
+      NEO4J_AUTH: "neo4j/${NEO4J_PASSWORD}"
+    ports:
+      - "127.0.0.1:7474:7474"
+      - "127.0.0.1:7687:7687"
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+
+  # InfluxDB
+  influxdb:
+    image: influxdb:2.7
+    container_name: athar_influxdb
+    restart: unless-stopped
+    environment:
+      DOCKER_INFLUXDB_INIT_MODE: setup
+      DOCKER_INFLUXDB_INIT_USERNAME: ${INFLUXDB_USERNAME}
+      DOCKER_INFLUXDB_INIT_PASSWORD: ${INFLUXDB_PASSWORD}
+      DOCKER_INFLUXDB_INIT_ORG: ${INFLUXDB_ORG}
+      DOCKER_INFLUXDB_INIT_BUCKET: ${INFLUXDB_BUCKET}
+      DOCKER_INFLUXDB_INIT_ADMIN_TOKEN: ${INFLUXDB_TOKEN}
+    ports:
+      - "127.0.0.1:8086:8086"
+    volumes:
+      - influxdb_data:/var/lib/influxdb2
+      - influxdb_config:/etc/influxdb2
+
+volumes:
+  mongodb_data:
+  mongodb2_data:
+  mongodb3_data:
+  redis_data:
+  neo4j_data:
+  neo4j_logs:
+  influxdb_data:
+  influxdb_config:

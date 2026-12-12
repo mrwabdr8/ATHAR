@@ -1,0 +1,46 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Backups
+backups/
+*.gz
+*.dump
+*.bak
+
+# Local files
+*.log
+*.tmp
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Recordings
+*.mp4
+
+# Model cache
+.cache/
+models_cache/
+# Development and maintenance scripts
+
+ATHAR_final_fixes.py
+fix_city_images.py
+fix_site_images.py
+upgrade_frontend.py
+generate_dataset.py
+export_demo_data.py
+tests/provider_accounts.py
+tests/provider_photos.py
+tests/sync_tours.py

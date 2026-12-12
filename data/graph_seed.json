@@ -1,0 +1,2171 @@
+{
+  "nodes": [
+    {
+      "id": "C001",
+      "label": "City",
+      "props": {
+        "id": "C001",
+        "name": "Hebron"
+      }
+    },
+    {
+      "id": "C002",
+      "label": "City",
+      "props": {
+        "id": "C002",
+        "name": "Bethlehem"
+      }
+    },
+    {
+      "id": "C003",
+      "label": "City",
+      "props": {
+        "id": "C003",
+        "name": "Jericho"
+      }
+    },
+    {
+      "id": "C004",
+      "label": "City",
+      "props": {
+        "id": "C004",
+        "name": "Nablus"
+      }
+    },
+    {
+      "id": "S001",
+      "label": "Site",
+      "props": {
+        "id": "S001",
+        "name": "Hebron Old City",
+        "category": "Historical"
+      }
+    },
+    {
+      "id": "S002",
+      "label": "Site",
+      "props": {
+        "id": "S002",
+        "name": "Ibrahimi Mosque",
+        "category": "Religious"
+      }
+    },
+    {
+      "id": "S003",
+      "label": "Site",
+      "props": {
+        "id": "S003",
+        "name": "Church of the Nativity",
+        "category": "Religious"
+      }
+    },
+    {
+      "id": "S004",
+      "label": "Site",
+      "props": {
+        "id": "S004",
+        "name": "Bethlehem Old City",
+        "category": "Historical"
+      }
+    },
+    {
+      "id": "S005",
+      "label": "Site",
+      "props": {
+        "id": "S005",
+        "name": "Tell es-Sultan",
+        "category": "Archaeological"
+      }
+    },
+    {
+      "id": "S006",
+      "label": "Site",
+      "props": {
+        "id": "S006",
+        "name": "Hisham Palace",
+        "category": "Archaeological"
+      }
+    },
+    {
+      "id": "S007",
+      "label": "Site",
+      "props": {
+        "id": "S007",
+        "name": "Nablus Old City",
+        "category": "Historical"
+      }
+    },
+    {
+      "id": "S008",
+      "label": "Site",
+      "props": {
+        "id": "S008",
+        "name": "Sebastia",
+        "category": "Archaeological"
+      }
+    },
+    {
+      "id": "V001",
+      "label": "Visitor",
+      "props": {
+        "id": "V001",
+        "name": "Demo Visitor 1"
+      }
+    },
+    {
+      "id": "V002",
+      "label": "Visitor",
+      "props": {
+        "id": "V002",
+        "name": "Demo Visitor 2"
+      }
+    },
+    {
+      "id": "V003",
+      "label": "Visitor",
+      "props": {
+        "id": "V003",
+        "name": "Demo Visitor 3"
+      }
+    },
+    {
+      "id": "I001",
+      "label": "Interest",
+      "props": {
+        "id": "I001",
+        "name": "History"
+      }
+    },
+    {
+      "id": "I002",
+      "label": "Interest",
+      "props": {
+        "id": "I002",
+        "name": "Architecture"
+      }
+    },
+    {
+      "id": "I003",
+      "label": "Interest",
+      "props": {
+        "id": "I003",
+        "name": "Religious Heritage"
+      }
+    },
+    {
+      "id": "I004",
+      "label": "Interest",
+      "props": {
+        "id": "I004",
+        "name": "Archaeology"
+      }
+    },
+    {
+      "id": "I005",
+      "label": "Interest",
+      "props": {
+        "id": "I005",
+        "name": "Local Markets"
+      }
+    },
+    {
+      "id": "I006",
+      "label": "Interest",
+      "props": {
+        "id": "I006",
+        "name": "Traditional Food"
+      }
+    },
+    {
+      "id": "G001",
+      "label": "Guide",
+      "props": {
+        "id": "G001",
+        "name": "Omar Hassan",
+        "languages": [
+          "Arabic",
+          "English"
+        ]
+      }
+    },
+    {
+      "id": "G002",
+      "label": "Guide",
+      "props": {
+        "id": "G002",
+        "name": "Yousef Ahmad",
+        "languages": [
+          "Arabic",
+          "English"
+        ]
+      }
+    },
+    {
+      "id": "H001",
+      "label": "Guesthouse",
+      "props": {
+        "id": "H001",
+        "name": "Heritage Guesthouse"
+      }
+    },
+    {
+      "id": "T001",
+      "label": "Tour",
+      "props": {
+        "id": "T001",
+        "name": "Hebron Heritage Tour"
+      }
+    },
+    {
+      "id": "T002",
+      "label": "Tour",
+      "props": {
+        "id": "T002",
+        "name": "Bethlehem Cultural Tour"
+      }
+    },
+    {
+      "id": "T003",
+      "label": "Tour",
+      "props": {
+        "id": "T003",
+        "name": "Hebron Walking Tour"
+      }
+    },
+    {
+      "id": "C005",
+      "label": "City",
+      "props": {
+        "id": "C005",
+        "name": "Jerusalem"
+      }
+    },
+    {
+      "id": "C006",
+      "label": "City",
+      "props": {
+        "id": "C006",
+        "name": "Ramallah"
+      }
+    },
+    {
+      "id": "C007",
+      "label": "City",
+      "props": {
+        "id": "C007",
+        "name": "Jenin"
+      }
+    },
+    {
+      "id": "C008",
+      "label": "City",
+      "props": {
+        "id": "C008",
+        "name": "Tulkarm"
+      }
+    },
+    {
+      "id": "C009",
+      "label": "City",
+      "props": {
+        "id": "C009",
+        "name": "Qalqilya"
+      }
+    },
+    {
+      "id": "C010",
+      "label": "City",
+      "props": {
+        "id": "C010",
+        "name": "Salfit"
+      }
+    },
+    {
+      "id": "C011",
+      "label": "City",
+      "props": {
+        "id": "C011",
+        "name": "Tubas"
+      }
+    },
+    {
+      "id": "C012",
+      "label": "City",
+      "props": {
+        "id": "C012",
+        "name": "Gaza City"
+      }
+    },
+    {
+      "id": "C013",
+      "label": "City",
+      "props": {
+        "id": "C013",
+        "name": "Jabalia"
+      }
+    },
+    {
+      "id": "C014",
+      "label": "City",
+      "props": {
+        "id": "C014",
+        "name": "Deir al-Balah"
+      }
+    },
+    {
+      "id": "C015",
+      "label": "City",
+      "props": {
+        "id": "C015",
+        "name": "Khan Yunis"
+      }
+    },
+    {
+      "id": "C016",
+      "label": "City",
+      "props": {
+        "id": "C016",
+        "name": "Rafah"
+      }
+    },
+    {
+      "id": "S009",
+      "label": "Site",
+      "props": {
+        "id": "S009",
+        "name": "Old City of Jerusalem",
+        "category": "Historical"
+      }
+    },
+    {
+      "id": "S010",
+      "label": "Site",
+      "props": {
+        "id": "S010",
+        "name": "Dome of the Rock",
+        "category": "Religious"
+      }
+    },
+    {
+      "id": "S011",
+      "label": "Site",
+      "props": {
+        "id": "S011",
+        "name": "Al-Qibli Mosque",
+        "category": "Religious"
+      }
+    },
+    {
+      "id": "S012",
+      "label": "Site",
+      "props": {
+        "id": "S012",
+        "name": "Church of the Holy Sepulchre",
+        "category": "Religious"
+      }
+    },
+    {
+      "id": "S013",
+      "label": "Site",
+      "props": {
+        "id": "S013",
+        "name": "Ramallah Old Town",
+        "category": "Historical"
+      }
+    },
+    {
+      "id": "S014",
+      "label": "Site",
+      "props": {
+        "id": "S014",
+        "name": "Mahmoud Darwish Museum",
+        "category": "Cultural"
+      }
+    },
+    {
+      "id": "S015",
+      "label": "Site",
+      "props": {
+        "id": "S015",
+        "name": "Burqin Church",
+        "category": "Religious"
+      }
+    },
+    {
+      "id": "S016",
+      "label": "Site",
+      "props": {
+        "id": "S016",
+        "name": "Khirbet Irtah",
+        "category": "Archaeological"
+      }
+    },
+    {
+      "id": "S017",
+      "label": "Site",
+      "props": {
+        "id": "S017",
+        "name": "Khirbet Sir",
+        "category": "Archaeological"
+      }
+    },
+    {
+      "id": "S018",
+      "label": "Site",
+      "props": {
+        "id": "S018",
+        "name": "Deir Istiya Old Town",
+        "category": "Historical"
+      }
+    },
+    {
+      "id": "S019",
+      "label": "Site",
+      "props": {
+        "id": "S019",
+        "name": "Tell el-Farah North",
+        "category": "Archaeological"
+      }
+    },
+    {
+      "id": "S020",
+      "label": "Site",
+      "props": {
+        "id": "S020",
+        "name": "Great Omari Mosque",
+        "category": "Religious"
+      }
+    },
+    {
+      "id": "S021",
+      "label": "Site",
+      "props": {
+        "id": "S021",
+        "name": "Saint Porphyrius Church",
+        "category": "Religious"
+      }
+    },
+    {
+      "id": "S022",
+      "label": "Site",
+      "props": {
+        "id": "S022",
+        "name": "Byzantine Church of Jabalia",
+        "category": "Archaeological"
+      }
+    },
+    {
+      "id": "S023",
+      "label": "Site",
+      "props": {
+        "id": "S023",
+        "name": "Saint Hilarion Monastery",
+        "category": "Archaeological"
+      }
+    },
+    {
+      "id": "S024",
+      "label": "Site",
+      "props": {
+        "id": "S024",
+        "name": "Barquq Castle",
+        "category": "Historical"
+      }
+    },
+    {
+      "id": "S025",
+      "label": "Site",
+      "props": {
+        "id": "S025",
+        "name": "Tell Rafah",
+        "category": "Archaeological"
+      }
+    },
+    {
+      "id": "V70bdb65c8de840829da8e78977818cd7",
+      "label": "Visitor",
+      "props": {
+        "id": "V70bdb65c8de840829da8e78977818cd7",
+        "name": "Demo Visitor 9"
+      }
+    },
+    {
+      "id": "V6c03cc5803b04f46b144cb392665d6ba",
+      "label": "Visitor",
+      "props": {
+        "id": "V6c03cc5803b04f46b144cb392665d6ba",
+        "name": "Demo Visitor 10"
+      }
+    },
+    {
+      "id": "Va35720b9beab42518a783b07da913ddf",
+      "label": "Visitor",
+      "props": {
+        "id": "Va35720b9beab42518a783b07da913ddf",
+        "name": "Demo Visitor 11"
+      }
+    },
+    {
+      "id": "Vfc207125fc174b3d9aa14d0d15779da2",
+      "label": "Visitor",
+      "props": {
+        "id": "Vfc207125fc174b3d9aa14d0d15779da2",
+        "name": "Demo Visitor 12"
+      }
+    },
+    {
+      "id": "Vdd0f273b98e04e35bb87d1c2cce995d8",
+      "label": "Visitor",
+      "props": {
+        "id": "Vdd0f273b98e04e35bb87d1c2cce995d8",
+        "name": "Demo Visitor 13"
+      }
+    },
+    {
+      "id": "Vf2ddafafaca345f490e310287566fff2",
+      "label": "Visitor",
+      "props": {
+        "id": "Vf2ddafafaca345f490e310287566fff2",
+        "name": "Demo Visitor 14"
+      }
+    },
+    {
+      "id": "Va3f71daca2bf48d990608243b0056fe6",
+      "label": "Visitor",
+      "props": {
+        "id": "Va3f71daca2bf48d990608243b0056fe6",
+        "name": "Demo Visitor 15"
+      }
+    },
+    {
+      "id": "Vad962d3372dd4265a3488a01d4181448",
+      "label": "Visitor",
+      "props": {
+        "id": "Vad962d3372dd4265a3488a01d4181448",
+        "name": "Demo Visitor 16"
+      }
+    },
+    {
+      "id": "V7bd369d6fe4248f29f1bc0d1c293d7f9",
+      "label": "Visitor",
+      "props": {
+        "id": "V7bd369d6fe4248f29f1bc0d1c293d7f9",
+        "name": "Demo Visitor 17"
+      }
+    },
+    {
+      "id": "Vfa353ca749a34bceaa26663211541b34",
+      "label": "Visitor",
+      "props": {
+        "id": "Vfa353ca749a34bceaa26663211541b34",
+        "name": "Demo Visitor 18"
+      }
+    },
+    {
+      "id": "Vbad56dbc9c2a4ba8992e1980dc5bcd70",
+      "label": "Visitor",
+      "props": {
+        "id": "Vbad56dbc9c2a4ba8992e1980dc5bcd70",
+        "name": "Demo Visitor 19"
+      }
+    },
+    {
+      "id": "V0975d4edd64b4486b7531ec31578803a",
+      "label": "Visitor",
+      "props": {
+        "id": "V0975d4edd64b4486b7531ec31578803a",
+        "name": "Demo Visitor 20"
+      }
+    },
+    {
+      "id": "T35d7ddad7d73486991710bfa9daf84b9",
+      "label": "Tour",
+      "props": {
+        "id": "T35d7ddad7d73486991710bfa9daf84b9",
+        "name": "[DEMO] Historical Tour 1"
+      }
+    },
+    {
+      "id": "Tb2b774a77b914d0b9316ce8676240073",
+      "label": "Tour",
+      "props": {
+        "id": "Tb2b774a77b914d0b9316ce8676240073",
+        "name": "[DEMO] Historical Tour 2"
+      }
+    },
+    {
+      "id": "TDEMO-C001-1",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C001-1",
+        "name": "Hebron Walking Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C001-2",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C001-2",
+        "name": "Hebron Cultural Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C001-3",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C001-3",
+        "name": "Hebron Historical Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C001-4",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C001-4",
+        "name": "Hebron Heritage Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C002-1",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C002-1",
+        "name": "Bethlehem Walking Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C002-2",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C002-2",
+        "name": "Bethlehem Cultural Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C002-3",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C002-3",
+        "name": "Bethlehem Historical Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C002-4",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C002-4",
+        "name": "Bethlehem Heritage Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C003-1",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C003-1",
+        "name": "Jericho Walking Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C003-2",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C003-2",
+        "name": "Jericho Cultural Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C003-3",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C003-3",
+        "name": "Jericho Historical Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C003-4",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C003-4",
+        "name": "Jericho Heritage Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C004-1",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C004-1",
+        "name": "Nablus Walking Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C004-2",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C004-2",
+        "name": "Nablus Cultural Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C004-3",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C004-3",
+        "name": "Nablus Historical Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C004-4",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C004-4",
+        "name": "Nablus Heritage Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C005-1",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C005-1",
+        "name": "Jerusalem Walking Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C005-2",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C005-2",
+        "name": "Jerusalem Cultural Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C005-3",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C005-3",
+        "name": "Jerusalem Historical Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C005-4",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C005-4",
+        "name": "Jerusalem Heritage Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C006-1",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C006-1",
+        "name": "Ramallah Walking Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C006-2",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C006-2",
+        "name": "Ramallah Cultural Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C006-3",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C006-3",
+        "name": "Ramallah Historical Tour"
+      }
+    },
+    {
+      "id": "TDEMO-C006-4",
+      "label": "Tour",
+      "props": {
+        "id": "TDEMO-C006-4",
+        "name": "Ramallah Heritage Tour"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "source": "S001",
+      "target": "C001",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S002",
+      "target": "C001",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S003",
+      "target": "C002",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S004",
+      "target": "C002",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S005",
+      "target": "C003",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S006",
+      "target": "C003",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S007",
+      "target": "C004",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S008",
+      "target": "C004",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "V001",
+      "target": "I001",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V001",
+      "target": "I002",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V002",
+      "target": "I001",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V002",
+      "target": "I003",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V003",
+      "target": "I004",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V003",
+      "target": "I005",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "S001",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S001",
+      "target": "I002",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S001",
+      "target": "I005",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S002",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S002",
+      "target": "I002",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S002",
+      "target": "I003",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S003",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S003",
+      "target": "I003",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S004",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S004",
+      "target": "I002",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S004",
+      "target": "I005",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S005",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S005",
+      "target": "I004",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S006",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S006",
+      "target": "I002",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S006",
+      "target": "I004",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S007",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S007",
+      "target": "I005",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S007",
+      "target": "I006",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S008",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S008",
+      "target": "I004",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "C001",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "S001",
+      "type": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "C002",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "S002",
+      "type": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "S003",
+      "type": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "S004",
+      "type": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "H001",
+      "target": "C001",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "T001",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "T001",
+      "target": "S001",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "T002",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "T001",
+      "target": "S002",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "T002",
+      "target": "S003",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "T003",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "T002",
+      "target": "S004",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "T003",
+      "target": "S001",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "T003",
+      "target": "S002",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "S001",
+      "target": "S002",
+      "type": "NEAR",
+      "props": {}
+    },
+    {
+      "source": "S003",
+      "target": "S004",
+      "type": "NEAR",
+      "props": {}
+    },
+    {
+      "source": "S005",
+      "target": "S006",
+      "type": "NEAR",
+      "props": {}
+    },
+    {
+      "source": "S007",
+      "target": "S008",
+      "type": "NEAR",
+      "props": {}
+    },
+    {
+      "source": "S009",
+      "target": "C005",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S009",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S009",
+      "target": "I002",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S009",
+      "target": "I003",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S009",
+      "target": "I005",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S010",
+      "target": "C005",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S010",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S010",
+      "target": "I002",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S010",
+      "target": "I003",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S011",
+      "target": "C005",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S011",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S011",
+      "target": "I002",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S011",
+      "target": "I003",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S012",
+      "target": "C005",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S012",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S012",
+      "target": "I003",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S013",
+      "target": "C006",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S013",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S013",
+      "target": "I002",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S014",
+      "target": "C006",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S014",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S015",
+      "target": "C007",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S015",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S015",
+      "target": "I002",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S015",
+      "target": "I003",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S016",
+      "target": "C008",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S016",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S016",
+      "target": "I004",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S017",
+      "target": "C009",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S017",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S017",
+      "target": "I004",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S018",
+      "target": "C010",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S018",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S018",
+      "target": "I002",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S019",
+      "target": "C011",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S019",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S019",
+      "target": "I004",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S020",
+      "target": "C012",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S020",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S020",
+      "target": "I002",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S020",
+      "target": "I003",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S021",
+      "target": "C012",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S021",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S021",
+      "target": "I003",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S022",
+      "target": "C013",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S022",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S022",
+      "target": "I003",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S022",
+      "target": "I004",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S023",
+      "target": "C014",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S023",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S023",
+      "target": "I003",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S023",
+      "target": "I004",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S024",
+      "target": "C015",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S024",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S024",
+      "target": "I002",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S025",
+      "target": "C016",
+      "type": "LOCATED_IN",
+      "props": {}
+    },
+    {
+      "source": "S025",
+      "target": "I001",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "S025",
+      "target": "I004",
+      "type": "RELATED_TO",
+      "props": {}
+    },
+    {
+      "source": "V6c03cc5803b04f46b144cb392665d6ba",
+      "target": "I001",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V6c03cc5803b04f46b144cb392665d6ba",
+      "target": "I002",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V6c03cc5803b04f46b144cb392665d6ba",
+      "target": "I003",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V70bdb65c8de840829da8e78977818cd7",
+      "target": "I001",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V70bdb65c8de840829da8e78977818cd7",
+      "target": "I003",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V70bdb65c8de840829da8e78977818cd7",
+      "target": "I004",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V6c03cc5803b04f46b144cb392665d6ba",
+      "target": "I004",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V6c03cc5803b04f46b144cb392665d6ba",
+      "target": "I005",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V6c03cc5803b04f46b144cb392665d6ba",
+      "target": "I006",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Va35720b9beab42518a783b07da913ddf",
+      "target": "I006",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Va35720b9beab42518a783b07da913ddf",
+      "target": "I001",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Vfc207125fc174b3d9aa14d0d15779da2",
+      "target": "I001",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Vfc207125fc174b3d9aa14d0d15779da2",
+      "target": "I003",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Vdd0f273b98e04e35bb87d1c2cce995d8",
+      "target": "I002",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Vdd0f273b98e04e35bb87d1c2cce995d8",
+      "target": "I006",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Vf2ddafafaca345f490e310287566fff2",
+      "target": "I002",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Vf2ddafafaca345f490e310287566fff2",
+      "target": "I001",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Va3f71daca2bf48d990608243b0056fe6",
+      "target": "I006",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Va3f71daca2bf48d990608243b0056fe6",
+      "target": "I005",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Vad962d3372dd4265a3488a01d4181448",
+      "target": "I001",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Vad962d3372dd4265a3488a01d4181448",
+      "target": "I005",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V7bd369d6fe4248f29f1bc0d1c293d7f9",
+      "target": "I004",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V7bd369d6fe4248f29f1bc0d1c293d7f9",
+      "target": "I001",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Vfa353ca749a34bceaa26663211541b34",
+      "target": "I001",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Vfa353ca749a34bceaa26663211541b34",
+      "target": "I006",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Vbad56dbc9c2a4ba8992e1980dc5bcd70",
+      "target": "I002",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "Vbad56dbc9c2a4ba8992e1980dc5bcd70",
+      "target": "I006",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V0975d4edd64b4486b7531ec31578803a",
+      "target": "I005",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "V0975d4edd64b4486b7531ec31578803a",
+      "target": "I006",
+      "type": "INTERESTED_IN",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "T35d7ddad7d73486991710bfa9daf84b9",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "T35d7ddad7d73486991710bfa9daf84b9",
+      "target": "S001",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "T35d7ddad7d73486991710bfa9daf84b9",
+      "target": "S002",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "Tb2b774a77b914d0b9316ce8676240073",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "Tb2b774a77b914d0b9316ce8676240073",
+      "target": "S003",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "Tb2b774a77b914d0b9316ce8676240073",
+      "target": "S004",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "TDEMO-C001-1",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C001-1",
+      "target": "S001",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "TDEMO-C001-2",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C001-2",
+      "target": "S001",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C001-2",
+      "target": "S002",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "TDEMO-C001-3",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C001-3",
+      "target": "S001",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C001-3",
+      "target": "S002",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "TDEMO-C001-4",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C001-4",
+      "target": "S001",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C001-4",
+      "target": "S002",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "TDEMO-C002-1",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C002-1",
+      "target": "S003",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "TDEMO-C002-2",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C002-2",
+      "target": "S003",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C002-2",
+      "target": "S004",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "TDEMO-C002-3",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C002-3",
+      "target": "S003",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C002-3",
+      "target": "S004",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "TDEMO-C002-4",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C002-4",
+      "target": "S003",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C002-4",
+      "target": "S004",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "TDEMO-C003-1",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "S005",
+      "type": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C003-1",
+      "target": "S005",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "TDEMO-C003-2",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C003-2",
+      "target": "S005",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "S006",
+      "type": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C003-2",
+      "target": "S006",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "TDEMO-C003-3",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C003-3",
+      "target": "S005",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C003-3",
+      "target": "S006",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "TDEMO-C003-4",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C003-4",
+      "target": "S005",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C003-4",
+      "target": "S006",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "TDEMO-C004-1",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "S007",
+      "type": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C004-1",
+      "target": "S007",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "TDEMO-C004-2",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C004-2",
+      "target": "S007",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "S008",
+      "type": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C004-2",
+      "target": "S008",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "TDEMO-C004-3",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C004-3",
+      "target": "S007",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C004-3",
+      "target": "S008",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "TDEMO-C004-4",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C004-4",
+      "target": "S007",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C004-4",
+      "target": "S008",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "TDEMO-C005-1",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "S009",
+      "type": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C005-1",
+      "target": "S009",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "TDEMO-C005-2",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C005-2",
+      "target": "S009",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "S010",
+      "type": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C005-2",
+      "target": "S010",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "S011",
+      "type": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C005-2",
+      "target": "S011",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "S012",
+      "type": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C005-2",
+      "target": "S012",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "TDEMO-C005-3",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C005-3",
+      "target": "S009",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C005-3",
+      "target": "S010",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C005-3",
+      "target": "S011",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C005-3",
+      "target": "S012",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G001",
+      "target": "TDEMO-C005-4",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C005-4",
+      "target": "S009",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C005-4",
+      "target": "S010",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C005-4",
+      "target": "S011",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C005-4",
+      "target": "S012",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "TDEMO-C006-1",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "S013",
+      "type": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C006-1",
+      "target": "S013",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "TDEMO-C006-2",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C006-2",
+      "target": "S013",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "S014",
+      "type": "COVERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C006-2",
+      "target": "S014",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "TDEMO-C006-3",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C006-3",
+      "target": "S013",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C006-3",
+      "target": "S014",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "G002",
+      "target": "TDEMO-C006-4",
+      "type": "OFFERS",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C006-4",
+      "target": "S013",
+      "type": "INCLUDES",
+      "props": {}
+    },
+    {
+      "source": "TDEMO-C006-4",
+      "target": "S014",
+      "type": "INCLUDES",
+      "props": {}
+    }
+  ]
+}
